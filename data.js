@@ -11,6 +11,93 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "cqxfgcp",
+      "slug": "un-vistazo-mas-cerca-del-on-dcpt-km810-de-kylian-mbappe",
+      "brand": "",
+      "category": "NOVEDAD",
+      "title": "Un vistazo más cerca del ON-DCPT-KM810 de Kylian Mbappé.",
+      "excerpt": "",
+      "date": "30 de Noviembre de 2026",
+      "cover": "assets/1796083911352-IMG_4782.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "image",
+          "id": "19u9fy5",
+          "src": "assets/1796083926074-IMG_4784.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "jsd9h5p",
+          "content": "Los comentarios al respecto son:"
+        },
+        {
+          "type": "text",
+          "id": "72eyzvd",
+          "content": "- Amortiguación receptiva a alta velocidad."
+        },
+        {
+          "type": "text",
+          "id": "pu9nxsj",
+          "content": "- La sensación descalza es pico."
+        },
+        {
+          "type": "text",
+          "id": "wta2txv",
+          "content": "- La velocidad de los puntos sienta bien."
+        },
+        {
+          "type": "text",
+          "id": "ltgpf9m",
+          "content": "- Parece que nos estamos acercando…"
+        },
+        {
+          "type": "video",
+          "id": "4e3yf6x",
+          "src": "assets/1796084066761-AQMn-P72u2tSY-6DmeF9lxOe1utg7THca5XXZxnu7FVMdBYQHa_xygx4lNKCAn8gV6FUluhjyKg9YdN7aYkP32nBDhQlWhyCCVjPZP0.mp4"
+        },
+        {
+          "type": "image",
+          "id": "tj4ovo2",
+          "src": "assets/1796084087544-IMG_4785.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "image-pair",
+          "id": "9ogu5sn",
+          "left": {
+            "src": "assets/1796084095490-IMG_4787.jpeg"
+          },
+          "right": {
+            "src": "assets/1796084101241-IMG_4786.jpeg"
+          }
+        },
+        {
+          "type": "text",
+          "id": "kebcrm9",
+          "content": "🛒 Próximamente en www.botinesaltagamacordoba.com"
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "vuxtttm",
       "slug": "radar-semanal-bagc",
       "brand": "",
