@@ -11,6 +11,64 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "blt7pe8",
+      "slug": "radar-semanal-bagc",
+      "brand": "",
+      "category": "EDITORIAL",
+      "title": "Radar Semanal BAGC",
+      "excerpt": "",
+      "date": "30 de Noviembre de 2026",
+      "cover": "assets/1796084178664-B897F54E-E3BE-49FD-8D83-BB9B06E772B2.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "text",
+          "id": "rw67dt3",
+          "content": "La última semana de noviembre dejó una señal clara para el mercado de botines de alta gama: 2027 ya empieza a jugarse."
+        },
+        {
+          "type": "text",
+          "id": "3e12w2j",
+          "content": "Nike continúa generando expectativa alrededor de los próximos Mercurial de edición especial ‘Safari’ y aguardando lanzarse el nuevo paquete de temporada de cara a la mitad de temporada."
+        },
+        {
+          "type": "text",
+          "id": "3vqd4cr",
+          "content": "Adidas avanza con los primeros indicios de Predator 27 y el regreso AdiPure, y mantiene viva la nostalgia con nuevas ediciones inspiradas en modelos históricos, reacondicionados con materiales tecnológicos e innovadores de hoy en día pero manteniéndose a su fiel estética. Al mismo tiempo, tecnologías como el ‘Project R.A.P.’ muestran hacia dónde puede dirigirse el futuro del calzado de fútbol, con fabricación aditiva y mayor personalización."
+        },
+        {
+          "type": "text",
+          "id": "lhw20ta",
+          "content": "Mientras que Puma presentó oficialmente la Future 10, una generación que apuesta nuevamente por la evolución del ajuste y la libertad de movimiento. Aunque hubo un retroceso en el país en cuanto a su fabricación con el cierre de la misma en La Rioja. Claramente la marca no está siendo tan demandante como lo esperaba."
+        },
+        {
+          "type": "text",
+          "id": "vnq70h0",
+          "content": "En Argentina, el Black Friday volvió a poner el precio en el centro de la escena, pero el segmento premium demuestra que todavía existe espacio para productos exclusivos, ediciones especiales y botines vinculados a grandes figuras."
+        },
+        {
+          "type": "text",
+          "id": "9danpwz",
+          "content": "Desde Botines Alta Gama Córdoba entendemos que la clave no está solamente en saber qué botín salió, sino en detectar qué viene, por qué importa y qué puede significar para cada jugador. Esa es la señal que nos deja esta semana: el mercado no espera al lanzamiento para generar deseo; muchas veces, la historia del próximo gran botín comienza mucho antes de que llegue a las canchas."
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "cqxfgcp",
       "slug": "un-vistazo-mas-cerca-del-on-dcpt-km810-de-kylian-mbappe",
       "brand": "",
