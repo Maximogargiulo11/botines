@@ -11401,6 +11401,62 @@ window.BAG_DATA = {
           "peso": "186 gr.",
           "coleccion": "‘United’ Chapter 4"
         }
+      },
+      {
+        "id": "n92ixxj",
+        "name": "Nike Tiempo Maestro Elite FG SE ‘Kids Of Immigrants’",
+        "colorway": "Naranja ",
+        "color": "#feb43f",
+        "price": 649999,
+        "availableSizes": [],
+        "sizes": {
+          "eu": [
+            "38",
+            "38.5",
+            "39",
+            "39.5",
+            "40",
+            "40.5",
+            "41",
+            "42",
+            "42.5",
+            "43",
+            "44",
+            "44.5",
+            "45",
+            "46"
+          ],
+          "us": [
+            "7.5",
+            "8",
+            "8.5",
+            "9",
+            "9.5",
+            "10",
+            "10.5",
+            "11"
+          ],
+          "uk": [
+            "6.5",
+            "7",
+            "7.5",
+            "8",
+            "8.5",
+            "9",
+            "9.5",
+            "10"
+          ]
+        },
+        "images": [
+          "assets/1796421015007-IMG_6117.jpeg"
+        ],
+        "videos": [],
+        "spec": {
+          "suela": "FG ",
+          "terreno": "Césped natural firme",
+          "peso": "186 gr.",
+          "coleccion": "‘Kids Of Immigrants’"
+        }
       }
     ],
     "adidas/f50": [
