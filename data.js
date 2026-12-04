@@ -11,6 +11,308 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "v2e2phb",
+      "slug": "dentro-de-adidas-el-regreso-de-adipure",
+      "brand": "Adidas",
+      "category": "LANZAMIENTO",
+      "title": "El tiempo se detiene. La magia se hace cargo 🕛✨",
+      "excerpt": "Pausa el ruido. Siente el juego.",
+      "date": "01 de Diciembre de 2026",
+      "cover": "assets/1796391932446-IMG_4817.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "assets/1796391941557-IMG_4818.jpeg",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "text",
+          "id": "esvua77",
+          "content": "En un juego cada vez más obsesionado con la velocidad, la potencia y el ruido, hay algo silenciosamente rebelde en un botín de fútbol construido en torno a la compostura."
+        },
+        {
+          "type": "text",
+          "id": "0u36kl6",
+          "content": "La capacidad de ralentizar el juego cuando todo a tu alrededor se está acelerando. Para ver cosas que otros no ven. Para hacer que lo increíblemente difícil parezca maravillosamente simple. "
+        },
+        {
+          "type": "text",
+          "id": "3g2wl8z",
+          "content": "En eso entra en Adidas el AdiPure."
+        },
+        {
+          "type": "image",
+          "id": "72nllqv",
+          "src": "assets/1796394787786-IMG_4799.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "4hzrmcg",
+          "content": "Para una generación de puro fútbol, el Adidas AdiPure representaba algo diferente. Una celebración de la artesanía, un diseño discreto y una apreciación por los detalles más finos del juego."
+        },
+        {
+          "type": "text",
+          "id": "bwlhtzg",
+          "content": "Ahora, casi dos décadas después de su introducción original en 2007, el silo regresa con un propósito renovado. Menos un ejercicio de nostalgia, más una reimaginación de lo que puede ser un botín de fútbol centrado en el tacto del juego moderno."
+        },
+        {
+          "type": "image-pair",
+          "id": "d1rhdyu",
+          "left": {
+            "src": "assets/1796394843594-IMG_4802.jpeg"
+          },
+          "right": {
+            "src": "assets/1796394852704-IMG_4815.jpeg"
+          }
+        },
+        {
+          "type": "text",
+          "id": "tmuvf6j",
+          "content": "Con Pedri encarnando la personalidad de una nueva generación de jugadores de AdiPure, nos sentamos con Jack Elkins y Solene Stoermann, de Adidas Football, para explorar la filosofía de diseño detrás de su resurrección, la importancia de la restricción creativa y el arte de hacer que el fútbol parezca sin esfuerzo."
+        },
+        {
+          "type": "image-pair",
+          "id": "ik7lm6j",
+          "left": {
+            "src": "assets/1796394931239-IMG_4798.jpeg"
+          },
+          "right": {
+            "src": "assets/1796394941992-IMG_4800.jpeg"
+          }
+        },
+        {
+          "type": "text",
+          "id": "u2f9tzc",
+          "content": "Pregunta: AdiPure es un nombre que tiene un peso significativo para una generación de aficionados al fútbol. ¿En qué momento esto se convirtió en algo más que un nuevo proyecto de botines de cuero natural y comenzó a convertirse en una verdadera resurrección?"
+        },
+        {
+          "type": "text",
+          "id": "z2lmi9b",
+          "content": "Stoermann: Para nosotros, nunca fue un caso de simplemente de decir: \"Traigamos de vuelta a AdiPure\". No queríamos crear un arranque de archivo. Se trataba mucho más de entender dónde estamos hoy, cómo ha evolucionado el juego y cómo es el jugador de toque moderno. "
+        },
+        {
+          "type": "text",
+          "id": "9ms53a1",
+          "content": "Queríamos definir a ese jugador. ¿Qué es diferente de hace 20 años, o incluso de hace 5 años atrás? Sabíamos que el ajuste, la comodidad y el tacto se todavía eran fundamentales. Esos no son negociables para ningún jugador de este tipo. Pero, ¿cómo nos aseguramos de que esas cualidades sigan siendo relevantes para el juego de hoy?"
+        },
+        {
+          "type": "text",
+          "id": "437ic4c",
+          "content": "Las mayores diferencias son la velocidad del juego y la necesidad de reaccionar rápidamente. Es por eso que crear una bota de fútbol más transpirable y ligera se volvió tan importante."
+        },
+        {
+          "type": "text",
+          "id": "wkiqmxh",
+          "content": "Cuando miramos hacia atrás a través del archivo, nos dimos cuenta de que uno de los principios funcionales de AdiPure era la combinación de patrimonio e innovación moderna. Ese es exactamente el principio que queríamos llevar adelante."
+        },
+        {
+          "type": "text",
+          "id": "xshjvi1",
+          "content": "Tuvimos nuestro primer capítulo en 2007, y ahora estamos comenzando uno nuevo. Estamos reuniendo las cualidades del cuero con una construcción de malla moderna y transpirable para satisfacer las necesidades de una nueva generación."
+        },
+        {
+          "type": "image-pair",
+          "id": "dvcikta",
+          "left": {
+            "src": "assets/1796395075032-IMG_4914.jpeg"
+          },
+          "right": {
+            "src": "assets/1796395080222-IMG_4915.jpeg"
+          }
+        },
+        {
+          "type": "text",
+          "id": "ycgbj4f",
+          "content": "Pregunta: Los silos de los botines a menudo se construyen en torno a la velocidad o la potencia. AdiPure se posiciona en torno a la compostura, el tacto y hacer que el juego parezca sin esfuerzo. ¿Cómo se traduce algo tan intangible como la calma en el diseño físico del producto?"
+        },
+        {
+          "type": "text",
+          "id": "5mg7caj",
+          "content": "Elkins: Una de las cosas de las que estamos orgullosos dentro de nuestra cartera es tener tres posicionamientos muy distintivos. Cuando estás diseñando en torno a la idea de compostura, una de las cosas más importantes es crear esta sensación perfecta. Casi como tener unas zapatillas en los pies."
+        },
+        {
+          "type": "text",
+          "id": "11sbkcz",
+          "content": "Se trata de crear algo tan cómodo que casi no te das cuenta de que lo estás usando. Eso permite que tu cerebro se concentre en otras cosas. No hay distracciones, y puedes confiar plenamente en lo que tienes en los pies."
+        },
+        {
+          "type": "text",
+          "id": "xxeczc8",
+          "content": "Es un enfoque muy sensato. No estás buscando otra cosa que te distraiga. Es solo un hermoso botín que ofrece exactamente lo que necesitas, cuando lo necesitas, con el toque y la comodidad óptima que estás buscando."
+        },
+        {
+          "type": "image",
+          "id": "i7wimg2",
+          "src": "assets/1796395161626-IMG_4916.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "f8vq7pr",
+          "content": "Pregunta: Al volver a visitar un silo como AdiPure, ¿cuáles eran los no negociables que tenían que sobrevivir a partir de la línea original, y cuáles eran los elementos que necesitaban ser completamente reimaginados para el juego de hoy? "
+        },
+        {
+          "type": "text",
+          "id": "ll7tu5t",
+          "content": "Stoermann: Para nosotros, los no negociables se definen en última instancia por lo que el jugador necesita. Lo primero que vimos fue esa interacción inicial con la pelota. ¿Cómo podemos absorber parte de la energía cinética de la pelota a través de los materiales que estamos usando?"
+        },
+        {
+          "type": "text",
+          "id": "o7gkcn0",
+          "content": "Por eso elegimos cuero para el antepié. Sentimos que era el material que mejor brindaba ese beneficio, absorbiendo esa energía inicial y dándole al jugador más tiempo para pensar en su próximo movimiento."
+        },
+        {
+          "type": "text",
+          "id": "uy8ixjc",
+          "content": "La siguiente consideración fue cómo podríamos hacer el botín más ligero para acomodar esos movimientos y reacciones rápidos. Ahí es donde entra la malla transpirable, además de proporcionar ese bloqueo a través del mediopié."
+        },
+        {
+          "type": "text",
+          "id": "jbm5zb8",
+          "content": "Finalmente, se trataba de mantener ese ajuste y comodidad excepcionales. Necesitas sentirte seguro en la bota y tener total confianza en lo que llevas puesto."
+        },
+        {
+          "type": "text",
+          "id": "t28ra6r",
+          "content": "Esos fueron los tres elementos que identificamos como no negociables. "
+        },
+        {
+          "type": "image-pair",
+          "id": "korqw8p",
+          "left": {
+            "src": "assets/1796394878573-IMG_4816.jpeg"
+          },
+          "right": {
+            "src": "assets/1796394890123-IMG_4801.jpeg"
+          }
+        },
+        {
+          "type": "text",
+          "id": "65xlrid",
+          "content": "Pregunta: El panorama del fútbol ha cambiado drásticamente desde la era original de AdiPure. ¿Cómo se ve un creador de juego moderno en 2026, y cómo ha influido un jugador como Pedri en el diseño de la bota?"
+        },
+        {
+          "type": "text",
+          "id": "igtmpc3",
+          "content": "Elkins: Es interesante porque hablamos mucho sobre la compostura, el tiempo de detención y todos los ingredientes que lo rodean. Pero también reconocemos que el creador de juego moderno no está simplemente parado en un círculo, dictando un juego desde un radio de 20 yardas. "
+        },
+        {
+          "type": "text",
+          "id": "ydvys4n",
+          "content": "Un jugador como Pedri se está moviendo por todo el campo. En un momento está dictando el juego desde una posición defensiva profunda, y diez segundos después está más arriba en el campo haciendo que el asesino final pase."
+        },
+        {
+          "type": "text",
+          "id": "vvnesl3",
+          "content": "Eso es algo que ha cambiado fundamentalmente desde la era anterior de AdiPure. La movilidad del juego es diferente. Cada jugador es un atleta, y cada jugador necesita un rendimiento ligero."
+        },
+        {
+          "type": "text",
+          "id": "k29o4mk",
+          "content": "Además de eso, las cosas que realmente queremos amplificar a través de este producto son la sensación y el tacto de la pelota. Esas son las cualidades que permiten que la creatividad pase, además de tener total confianza en el par. "
+        },
+        {
+          "type": "text",
+          "id": "dm77764",
+          "content": "Pregunta: Predator se siente agresivo, el F50 se siente rápido, mientras que AdiPure se siente algo discreto. ¿Qué tan difícil es diseñar un producto cuya personalidad sea intencionalmente más silenciosa que el resto de la gama?"
+        },
+        {
+          "type": "text",
+          "id": "8dt3cul",
+          "content": "Elkins: El desafío para nosotros fue ser intencionales sobre la moderación."
+        },
+        {
+          "type": "text",
+          "id": "3p9jln7",
+          "content": "Hay tanto lenguaje de diseño icónico dentro de la franquicia AdiPure, desde 2007 hasta cuando se suspendió. Podrías preguntar a diferentes atletas profesionales y consumidores qué encontraron icónico sobre AdiPure, o qué les encantó de él, y todos te darían algo diferente."
+        },
+        {
+          "type": "text",
+          "id": "ucl151w",
+          "content": "Pero si intentaras construir un botín de fútbol que incorporara todas esas cosas, se volvería demasiado ocupado. Simplemente estarían pasando demasiadas cosas."
+        },
+        {
+          "type": "text",
+          "id": "ts7zyjp",
+          "content": "Para nosotros, se trataba de ejercer moderación en el diseño general del producto y permitir que esos elementos realmente importantes se destacaran. El patrón acolchado, la construcción del mediopié. Dando a esos detalles el espacio para hablar por sí mismos."
+        },
+        {
+          "type": "text",
+          "id": "7zmvmk5",
+          "content": "Pregunta: El antepié de cuero cosido es uno de los elementos visuales más distintivos. Además del rendimiento, ¿qué papel jugaron la artesanía y la tactilidad en la creación de una conexión emocional entre el jugador y el botín?"
+        },
+        {
+          "type": "text",
+          "id": "ptsl20e",
+          "content": "Stoermann: El acolchado en forma de diamantes es obviamente una referencia visual al pasado. Había ciertos elementos del AdiPure original que queríamos utilizar porque realmente representaban lo que representaba el silo. Pero también tienen beneficios desde una perspectiva de rendimiento."
+        },
+        {
+          "type": "text",
+          "id": "erayu4a",
+          "content": "El cuero en sí es una cosa, pero cuando introduces ese acolchado, ayuda a absorber esos microimpactos iniciales y proporciona amortiguación adicional. Es una sensación que realmente puedes sentir en tu pie."
+        },
+        {
+          "type": "text",
+          "id": "ykslktr",
+          "content": "Hay razones muy intencionales por las que hemos incorporado esos elementos en el botín. La artesanía de las costuras es funcional, y eso también es cierto para los otros detalles que hemos introducido."
+        },
+        {
+          "type": "text",
+          "id": "mdt2gtn",
+          "content": "No están ahí simplemente desde un punto de vista estético. Están ahí para entregar algo al jugador."
+        },
+        {
+          "type": "text",
+          "id": "awghzon",
+          "content": "Pregunta: Si Predator representa a los extrovertidos del fútbol y el F50 representa a sus buscadores de emociones, ¿qué dice el usuario de AdiPure sobre sí mismo incluso antes de haber tocado la pelota?"
+        },
+        {
+          "type": "text",
+          "id": "oa4i4lk",
+          "content": "Stoermann: Creo que se trata del conocedor del fútbol. El jugador que está tranquilo bajo presión, que tiene un alto coeficiente intelectual futbolístico y realmente entiende el juego."
+        },
+        {
+          "type": "text",
+          "id": "zwak2an",
+          "content": "Es alguien que no necesita hacer mucho ruido. Alguien que puede reaccionar cuando todo a su alrededor se vuelve agitado, pero que hace que todo parezca sin esfuerzo."
+        },
+        {
+          "type": "text",
+          "id": "cho1hdz",
+          "content": "Así es como describiríamos el carácter de un jugador de AdiPure."
+        },
+        {
+          "type": "image-pair",
+          "id": "tan3kus",
+          "left": {
+            "src": "assets/1796395678762-IMG_4820.jpeg"
+          },
+          "right": {
+            "src": "assets/1796395687805-IMG_4819.jpeg"
+          }
+        },
+        {
+          "type": "text",
+          "id": "ou4g59j",
+          "content": "🛒 Disponibles en Botines Alta Gama Córdoba."
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "blt7pe8",
       "slug": "radar-semanal-bagc",
       "brand": "",
