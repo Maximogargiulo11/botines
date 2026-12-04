@@ -11407,7 +11407,7 @@ window.BAG_DATA = {
         "name": "Nike Tiempo Maestro Elite FG SE ‘Kids Of Immigrants’",
         "colorway": "Naranja ",
         "color": "#feb43f",
-        "price": 649999,
+        "price": 599999,
         "availableSizes": [],
         "sizes": {
           "eu": [
