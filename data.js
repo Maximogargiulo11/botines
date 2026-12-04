@@ -13351,6 +13351,106 @@ window.BAG_DATA = {
           "peso": "186 gr.",
           "coleccion": "‘Final Rush’ Pack"
         }
+      },
+      {
+        "id": "a6ywgxp",
+        "name": "Adidas AdiPure Elite FG",
+        "colorway": "Blanco / Amarillo Flúor ",
+        "color": "#ffffff",
+        "price": 549999,
+        "availableSizes": [],
+        "sizes": {
+          "eu": [
+            "38",
+            "38.5",
+            "39",
+            "39.5",
+            "40",
+            "40.5",
+            "41",
+            "42",
+            "42.5",
+            "43",
+            "44",
+            "44.5",
+            "45",
+            "46"
+          ],
+          "us": [
+            "7",
+            "7.5",
+            "8",
+            "8.5",
+            "9",
+            "9.5",
+            "10",
+            "10.5",
+            "11",
+            "11.5",
+            "12",
+            "12.5"
+          ],
+          "uk": []
+        },
+        "images": [
+          "assets/1796391383446-IMG_4821.webp"
+        ],
+        "videos": [],
+        "spec": {
+          "suela": "FG",
+          "terreno": "Césped natural firme",
+          "peso": "186 gr."
+        }
+      },
+      {
+        "id": "lhcgjqq",
+        "name": "Adidas AdiPure Elite SG",
+        "colorway": "Blanco / Amarillo flúor ",
+        "color": "#ffffff",
+        "price": 579999,
+        "availableSizes": [],
+        "sizes": {
+          "eu": [
+            "38",
+            "38.5",
+            "39",
+            "39.5",
+            "40",
+            "40.5",
+            "41",
+            "42",
+            "42.5",
+            "43",
+            "44",
+            "44.5",
+            "45",
+            "46"
+          ],
+          "us": [
+            "8.5",
+            "7",
+            "8",
+            "7.5",
+            "9",
+            "9.5",
+            "10",
+            "10.5",
+            "11",
+            "11.5",
+            "12",
+            "12.5"
+          ],
+          "uk": []
+        },
+        "images": [
+          "assets/1796391477171-IMG_4822.webp"
+        ],
+        "videos": [],
+        "spec": {
+          "suela": "SG",
+          "terreno": "Césped natural blando",
+          "peso": "216 gr."
+        }
       }
     ],
     "puma/future": [
