@@ -11,6 +11,86 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "prsxs75",
+      "slug": "notas-del-on-dcpt-km910-por-kylian-mbappe-notas-del-on-dcpt-km910-por-kylian-mbappe",
+      "brand": "",
+      "category": "NOVEDAD",
+      "title": "Notas del ON-DCPT-KM910, por Kylian Mbappé. Notas del ON-DCPT-KM910, por Kylian Mbappé. ",
+      "excerpt": "",
+      "date": "04 de Diciembre en 2026",
+      "cover": "assets/1796396527143-IMG_6092.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "text",
+          "id": "qwq4o40",
+          "content": "Descripción de una nueva versión:"
+        },
+        {
+          "type": "text",
+          "id": "yg1ss50",
+          "content": "- El nuevo color de ‘Lightspray’ se mantiene bajo presión."
+        },
+        {
+          "type": "text",
+          "id": "zl8o3r7",
+          "content": "- Nada que añadir. Tal vez algo para eliminar."
+        },
+        {
+          "type": "text",
+          "id": "8kaittw",
+          "content": "- Vamos a oscurecernos…"
+        },
+        {
+          "type": "image",
+          "id": "e0mxiac",
+          "src": "assets/1796396617533-IMG_6094.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "image-pair",
+          "id": "h7dvblq",
+          "left": {
+            "src": "assets/1796396630092-IMG_6093.jpeg"
+          },
+          "right": {
+            "src": "assets/1796396635335-IMG_6095.jpeg"
+          }
+        },
+        {
+          "type": "text",
+          "id": "p4ixe89",
+          "content": "@on @on.football"
+        },
+        {
+          "type": "text",
+          "id": "z9zjp34",
+          "content": "#DreamOn #LightSpray"
+        },
+        {
+          "type": "text",
+          "id": "5ym8lyr",
+          "content": "🛒 Próximamente en Botines Alta Gama Córdoba."
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "1b8tcl7",
       "slug": "nike-hypervenom-phantom-i-rgn",
       "brand": "Nike",
