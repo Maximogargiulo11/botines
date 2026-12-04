@@ -11,6 +11,115 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "1b8tcl7",
+      "slug": "nike-hypervenom-phantom-i-rgn",
+      "brand": "Nike",
+      "category": "NOVEDAD",
+      "title": "Nike Hypervenom Phantom I RGN 🙂‍↕️",
+      "excerpt": "",
+      "date": "03 de Diciembre de 2026",
+      "cover": "assets/1796396055760-Sin_ti_tulo_-_03_de_diciembre_de_2026_a_las_12.17.02-1.png",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "text",
+          "id": "c0074q6",
+          "content": "Nike Football está preparando un gran año para el regreso del silo icónico Hypervenom. "
+        },
+        {
+          "type": "image-pair",
+          "id": "akbhcsb",
+          "left": {
+            "src": "assets/1796396234272-Sin_ti_tulo_-_03_de_diciembre_de_2026_a_las_12.17.02-2.png"
+          },
+          "right": {
+            "src": "assets/1796396241131-Sin_ti_tulo_-_03_de_diciembre_de_2026_a_las_12.17.02-3.png"
+          }
+        },
+        {
+          "type": "text",
+          "id": "s0ctxj5",
+          "content": "Con los rumores ya altos sobre que Michael Olise y Erling Haaland se conviertan en las principales caras del relanzamiento, ha surgido ya otro par del Hypervenom Phantom I RGN."
+        },
+        {
+          "type": "text",
+          "id": "pu5ydq5",
+          "content": "Lanzada originalmente en 2013, el par original Hypervenom todavía es recordado con cariño por una selecta parte de atletas de todo el mundo. Elogiado por su incomparable parte superior NikeSkin, el diseño inició una serie de tres modelos antes de ser descontinuado y reemplazado por el silo Phantom, que tiene que ver con la puntuación de goles 🎯"
+        },
+        {
+          "type": "text",
+          "id": "vdt8xip",
+          "content": "El proyecto Hypervenom RGN surgió a mediados de 2025 y comenzó con el icónico color \"Black/Citrus\", apodado por un joven Neymar Jr., y luego seguido de otra edición especial como la ‘Hydra’. "
+        },
+        {
+          "type": "text",
+          "id": "ht5ls8d",
+          "content": "Después de un año y un cambio en pausa, este botín retro ha reaparecido en un esquema de color \"Volt Glow/Black\"."
+        },
+        {
+          "type": "text",
+          "id": "daefeqj",
+          "content": "La pareja mantiene su construcción con hoyuelos en la parte superior, lo que proporciona una experiencia única en la pelota. Swooshes ampliados alrededor del antepié medial y el talón lateral se entregan a acabados brillantes que evocan imágenes de serpientes letales. Bajo el pie, la placa de la suela está prestada del Hypervenom Phantom III, específicamente la versión Firm Ground (FG). Esta configuración ofrece un rendimiento más moderno que la configuración de la placa original de Hypervenom."
+        },
+        {
+          "type": "image",
+          "id": "d12jj40",
+          "src": "assets/1796396259266-Sin_ti_tulo_-_03_de_diciembre_de_2026_a_las_12.17.02-6.png",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "image",
+          "id": "swpeycd",
+          "src": "assets/1796396220996-Sin_ti_tulo_-_03_de_diciembre_de_2026_a_las_12.17.02-4.png",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "ot8z9dr",
+          "content": "Disfrutá de las imágenes oficiales y filtradas ya del próximo Hypervenom RGN \"Volt Glow/Black\" por delante. "
+        },
+        {
+          "type": "text",
+          "id": "v03gta2",
+          "content": "Se espera que los pares se lancen a través de la marca y por minoristas seleccionados, en Diciembre 🔜"
+        },
+        {
+          "type": "text",
+          "id": "c8ue1cf",
+          "content": "Nike Football ⏳"
+        },
+        {
+          "type": "image",
+          "id": "uxz1fty",
+          "src": "assets/1796396251720-Sin_ti_tulo_-_03_de_diciembre_de_2026_a_las_12.17.02-5.png",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "de4zdsu",
+          "content": "🛒 Próximamente en Botines Alta Gama Córdoba."
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "v2e2phb",
       "slug": "dentro-de-adidas-el-regreso-de-adipure",
       "brand": "Adidas",
