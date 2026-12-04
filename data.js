@@ -12,10 +12,10 @@ window.BAG_DATA = {
   "articles": [
     {
       "id": "prsxs75",
-      "slug": "notas-del-on-dcpt-km910-por-kylian-mbappe-notas-del-on-dcpt-km910-por-kylian-mbappe",
+      "slug": "notas-del-on-dcpt-km910-por-kylian-mbappe",
       "brand": "",
       "category": "NOVEDAD",
-      "title": "Notas del ON-DCPT-KM910, por Kylian Mbappé. Notas del ON-DCPT-KM910, por Kylian Mbappé. ",
+      "title": "Notas del ON-DCPT-KM910, por Kylian Mbappé. ",
       "excerpt": "",
       "date": "04 de Diciembre en 2026",
       "cover": "assets/1796396527143-IMG_6092.jpeg",
