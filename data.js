@@ -11,6 +11,64 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "3lxxt3u",
+      "slug": "radar-semanal-bagc",
+      "brand": "",
+      "category": "EDITORIAL",
+      "title": "Radar Semanal BAGC",
+      "excerpt": "El pasado vuelve a la cancha: Adidas recupera sus clásicos y Nike prepara nuevos lanzamientos.",
+      "date": "07 de Diciembre de 2026",
+      "cover": "assets/1796656419371-B897F54E-E3BE-49FD-8D83-BB9B06E772B2.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "text",
+          "id": "l44ajch",
+          "content": "El mercado de botines de gama alta comienza Diciembre y cierra el 2026 con una tendencia que promete marcar el rumbo de 2027: las grandes marcas apuestan por recuperar modelos históricos, reinterpretarlos y conectarlos con una nueva generación de futbolistas. La nostalgia, la innovación y las ediciones especiales vuelven a ocupar un lugar central en la industria."
+        },
+        {
+          "type": "text",
+          "id": "c2ral5j",
+          "content": "Adidas recupera una leyenda: la marca alemana presentó oficialmente el nuevo AdiPure, una línea histórica que regresa con materiales y tecnologías actualizadas. Su propuesta combina el tradicional tacto del cuero con soluciones modernas de ajuste y comodidad. Al mismo tiempo, crece la expectativa por Predator 27 y una posible edición ‘Icons Reborn’, que buscaría recuperar elementos estéticos de algunos de los modelos más recordados de la familia Predator."
+        },
+        {
+          "type": "text",
+          "id": "zzz6f9j",
+          "content": "Nike apuesta por la exclusividad: la colección Mambacurial, inspirada en el legado de Kobe Bryant, continúa despertando interés entre los aficionados y coleccionistas. Por otro lado, las filtraciones sobre un posible regreso de Hypervenom generan expectativa de cara a los próximos lanzamientos. Por el momento, esta última información ya cuenta con confirmación oficial de Nike para el Jueves 10 de Diciembre."
+        },
+        {
+          "type": "text",
+          "id": "7avoho7",
+          "content": "Un mercado cada vez más competitivo: en Argentina, las diferencias de precios entre gamas, generaciones y canales de venta hacen que los consumidores comparen cada vez más antes de elegir. En este escenario, las ediciones especiales, los modelos de alta gama y las generaciones anteriores representan distintas oportunidades para quienes buscan rendimiento, diseño y una buena relación entre precio y prestaciones."
+        },
+        {
+          "type": "text",
+          "id": "htp7st3",
+          "content": "Desde Botines Alta Gama Córdoba (BAGC) seguimos de cerca cada lanzamiento, filtración y evolución tecnológica para acercarte las novedades más importantes del fútbol mundial. Porque conocer un botín es mucho más que reconocer su diseño: es entender su historia, sus materiales y lo que puede ofrecer dentro de la cancha."
+        },
+        {
+          "type": "text",
+          "id": "4biif7g",
+          "content": "Seguinos y descubrí antes que nadie lo que viene en el mundo de los botines."
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "prsxs75",
       "slug": "notas-del-on-dcpt-km910-por-kylian-mbappe",
       "brand": "",
