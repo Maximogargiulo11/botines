@@ -13715,7 +13715,7 @@ window.BAG_DATA = {
       },
       {
         "id": "fhat0ob",
-        "name": "Adidas Predator Elite FG ‘Icons Reborn’",
+        "name": "Adidas Predator 27 Elite FG ‘Icons Reborn’",
         "colorway": "Azul / Rojo",
         "color": "#012f7b",
         "price": 599999,
@@ -13767,7 +13767,7 @@ window.BAG_DATA = {
       },
       {
         "id": "axj438g",
-        "name": "Adidas Predator Elite FT SG ‘Icons Reborns’",
+        "name": "Adidas Predator 27 Elite FT SG ‘Icons Reborns’",
         "colorway": "Azul / Rojo",
         "color": "#012f7b",
         "price": 749999,
@@ -13813,6 +13813,110 @@ window.BAG_DATA = {
         "spec": {
           "suela": "SG",
           "terreno": "Césped natural blando",
+          "peso": "216 gr.",
+          "coleccion": "‘Icons Reborns’"
+        }
+      },
+      {
+        "id": "u0d1ixx",
+        "name": "Adidas Predator 27 Elite LL FG ‘Icons Reborns’",
+        "colorway": "Azul / Rojo",
+        "color": "#012f7b",
+        "price": 699999,
+        "availableSizes": [],
+        "sizes": {
+          "eu": [
+            "38",
+            "38.5",
+            "39",
+            "39.5",
+            "40",
+            "40.5",
+            "41",
+            "42",
+            "42.5",
+            "43",
+            "44",
+            "44.5",
+            "45",
+            "46"
+          ],
+          "us": [
+            "7",
+            "7.5",
+            "8",
+            "9.5",
+            "8.5",
+            "9",
+            "10",
+            "10.5",
+            "11",
+            "11.5",
+            "12",
+            "12.5",
+            "13"
+          ],
+          "uk": []
+        },
+        "images": [
+          "assets/1796765580417-IMG_4945.jpeg"
+        ],
+        "videos": [],
+        "spec": {
+          "suela": "FG",
+          "terreno": "Césped natural firme",
+          "peso": "186 gr.",
+          "coleccion": "‘Icons Reborns’"
+        }
+      },
+      {
+        "id": "sota9cl",
+        "name": "Adidas Predator 27 Elite LL SG ‘Icons Reborns’",
+        "colorway": "Azul / Rojo",
+        "color": "#012f7b",
+        "price": 749999,
+        "availableSizes": [],
+        "sizes": {
+          "eu": [
+            "38",
+            "38.5",
+            "39",
+            "39.5",
+            "40",
+            "40.5",
+            "41",
+            "42",
+            "42.5",
+            "43",
+            "44",
+            "44.5",
+            "45",
+            "46"
+          ],
+          "us": [
+            "7",
+            "7.5",
+            "8",
+            "8.5",
+            "9",
+            "9.5",
+            "10",
+            "10.5",
+            "11.5",
+            "12",
+            "11",
+            "12.5",
+            "13"
+          ],
+          "uk": []
+        },
+        "images": [
+          "assets/1796765657337-IMG_4946.jpeg"
+        ],
+        "videos": [],
+        "spec": {
+          "suela": "SG",
+          "terreno": "Césped natural blando ",
           "peso": "216 gr.",
           "coleccion": "‘Icons Reborns’"
         }
