@@ -11,6 +11,101 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "r6qnmvw",
+      "slug": "adidas-revela-la-nueva-generacion-de-predator-con-la-edicion-especial-icons-reborn",
+      "brand": "Adidas",
+      "category": "LANZAMIENTO",
+      "title": "Adidas revela la nueva generación de Predator, con la edición especial ‘Icons Reborn’",
+      "excerpt": "",
+      "date": "08 de Diciembre de 2026",
+      "cover": "assets/1796751957750-IMG_4934.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "text",
+          "id": "6gbqsiw",
+          "content": "Justo a tiempo para Navidad, Adidas lanza oficialmente la próxima generación del icónico Predator 27 con la revelación de la edición especial de colores ‘Icons Reborn’, ofreciendo un primer vistazo de lo que vendrá cuando el par aterrice en su totalidad al comienzo del nuevo año."
+        },
+        {
+          "type": "text",
+          "id": "5zct731",
+          "content": "El Adidas Predator 27 ‘Icons Reborn' ha sido visto en campos de todo el mundo durante la última semana, pero ahora finalmente tenemos un vistazo adecuado a través del lanzamiento oficial. Vestido con una combinación de colores \"Tech Indigo/Ftwr White/Lucid Red\", aprovecha una seria herencia Predator mientras le da un toque fresco y moderno. "
+        },
+        {
+          "type": "image",
+          "id": "d59jjvu",
+          "src": "assets/1796752011584-IMG_4938.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "xnw9d5b",
+          "content": "La mayor actualización visual viene a través de la marca ‘Three Stripes’, que ahora se envuelve alrededor de la bota en un diseño amplio de 360 grados."
+        },
+        {
+          "type": "image-pair",
+          "id": "nz24np5",
+          "left": {
+            "src": "assets/1796752022128-IMG_4936.jpeg"
+          },
+          "right": {
+            "src": "assets/1796752031740-IMG_4935.jpeg"
+          }
+        },
+        {
+          "type": "text",
+          "id": "54grii6",
+          "content": "Esta combinación de colores de lanzamiento toma su inspiración directamente del legendario Predator Precision de principios de la década de 2000. Una rica parte superior azul se combina con la característica lengüeta plegable roja y las nítidas rayas blancas de ‘Three Stripes’, reelaborando la icónica combinación de color Precision \"Blue Grey\" para una nueva generación. "
+        },
+        {
+          "type": "text",
+          "id": "ytzmlsj",
+          "content": "Naturalmente, Adidas tampoco está limitando las cosas a la versión con lengüeta, con opciones también con cordones (Elite) y sin cordones (Laceless) que llegan juntos. Y si estamos siendo honestos, hay un caso particular que se puede apreciar de que la nueva generación de este silo pareciera verse mejor en la versión Laceless, donde las tres ondas ininterrumpidas crean uno de los looks Predator más limpios y llamativos en años."
+        },
+        {
+          "type": "image-pair",
+          "id": "fofx7pp",
+          "left": {
+            "src": "assets/1796752075757-IMG_4951.jpeg"
+          },
+          "right": {
+            "src": "assets/1796752082474-IMG_4956.jpeg"
+          }
+        },
+        {
+          "type": "text",
+          "id": "rwyom3b",
+          "content": "En cuanto al rendimiento, el Predator 27 está construido en torno a la nueva parte superior de NANOSTRIKE+. "
+        },
+        {
+          "type": "text",
+          "id": "zb2xxi0",
+          "content": "Diseñado para equilibrar la comodidad y la precisión, combina una construcción de malla ligera con elementos de agarre integrados para crear una sensación más suave y adaptable que las generaciones anteriores. "
+        },
+        {
+          "type": "text",
+          "id": "23k9nht",
+          "content": "¿El resultado? Es un botín que se amolda naturalmente al pie sin dejar de ofrecer el control cercano y la capacidad de respuesta que los jugadores esperan."
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "3lxxt3u",
       "slug": "radar-semanal-bagc",
       "brand": "",
