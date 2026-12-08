@@ -55,16 +55,6 @@ window.BAG_DATA = {
           "content": "La mayor actualización visual viene a través de la marca ‘Three Stripes’, que ahora se envuelve alrededor de la bota en un diseño amplio de 360 grados."
         },
         {
-          "type": "image-pair",
-          "id": "nz24np5",
-          "left": {
-            "src": "assets/1796752022128-IMG_4936.jpeg"
-          },
-          "right": {
-            "src": "assets/1796752031740-IMG_4935.jpeg"
-          }
-        },
-        {
           "type": "text",
           "id": "54grii6",
           "content": "Esta combinación de colores de lanzamiento toma su inspiración directamente del legendario Predator Precision de principios de la década de 2000. Una rica parte superior azul se combina con la característica lengüeta plegable roja y las nítidas rayas blancas de ‘Three Stripes’, reelaborando la icónica combinación de color Precision \"Blue Grey\" para una nueva generación. "
@@ -90,6 +80,13 @@ window.BAG_DATA = {
           "content": "En cuanto al rendimiento, el Predator 27 está construido en torno a la nueva parte superior de NANOSTRIKE+. "
         },
         {
+          "type": "image",
+          "id": "u2q52rt",
+          "src": "assets/1796752316006-IMG_4936.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
           "type": "text",
           "id": "zb2xxi0",
           "content": "Diseñado para equilibrar la comodidad y la precisión, combina una construcción de malla ligera con elementos de agarre integrados para crear una sensación más suave y adaptable que las generaciones anteriores. "
@@ -98,6 +95,75 @@ window.BAG_DATA = {
           "type": "text",
           "id": "23k9nht",
           "content": "¿El resultado? Es un botín que se amolda naturalmente al pie sin dejar de ofrecer el control cercano y la capacidad de respuesta que los jugadores esperan."
+        },
+        {
+          "type": "image",
+          "id": "b6np87v",
+          "src": "assets/1796752221441-IMG_4941.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "68ijkvw",
+          "content": "Uno de los mayores cambios se produce en la zona de ataque. "
+        },
+        {
+          "type": "text",
+          "id": "arjyw9g",
+          "content": "Los elementos de goma tradicionales que han definido las generaciones recientes de Predator han sido reemplazados por una impresión de agarre de silicona, creando un área de contacto más ligera, elegante y suave. "
+        },
+        {
+          "type": "text",
+          "id": "4am7ztk",
+          "content": "Le da a los jugadores una sensación más natural en la pelota mientras conserva el agarre y la precisión adicionales que se encuentran en el corazón del ADN de Predator."
+        },
+        {
+          "type": "text",
+          "id": "b7vgg42",
+          "content": "Bajo los pies, Adidas también ha traído de vuelta el icónico POWERSPINE. "
+        },
+        {
+          "type": "image",
+          "id": "s2u6akf",
+          "src": "assets/1796752359516-IMG_4935.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "f0wyq8x",
+          "content": "Sentado a través del mediopié, proporciona estabilidad adicional y ayuda a maximizar la transferencia de energía a través de cada movimiento. "
+        },
+        {
+          "type": "text",
+          "id": "kjbdg7z",
+          "content": "En términos simples, está ahí para crear una plataforma sólida al golpear la pelota, ayudando a los jugadores a generar poder mientras se mantienen compuestos cuando llega el gran momento."
+        },
+        {
+          "type": "image-pair",
+          "id": "8r4xx2y",
+          "left": {
+            "src": "assets/1796752230988-IMG_4942.jpeg"
+          },
+          "right": {
+            "src": "assets/1796752238901-IMG_4940.jpeg"
+          }
+        },
+        {
+          "type": "text",
+          "id": "zs4ey5p",
+          "content": "El mismo nombre de Predator, estética familiar, pero todo actualizado para el juego moderno. "
+        },
+        {
+          "type": "text",
+          "id": "k5t6v3p",
+          "content": "Llega justo en 2027, para alinearse junto al AdiPure que también regresa."
+        },
+        {
+          "type": "text",
+          "id": "3z5h0yv",
+          "content": "🛒 Disponibles en Botines Alta Gama Córdoba."
         }
       ],
       "relatedProduct": null,
