@@ -13712,6 +13712,110 @@ window.BAG_DATA = {
           "peso": "186 gr.",
           "coleccion": "‘Y-3’"
         }
+      },
+      {
+        "id": "fhat0ob",
+        "name": "Adidas Predator Elite FG ‘Icons Reborn’",
+        "colorway": "Azul / Rojo",
+        "color": "#012f7b",
+        "price": 599999,
+        "availableSizes": [],
+        "sizes": {
+          "eu": [
+            "38",
+            "38.5",
+            "39",
+            "39.5",
+            "40",
+            "40.5",
+            "41",
+            "42",
+            "42.5",
+            "43",
+            "44",
+            "44.5",
+            "45",
+            "46"
+          ],
+          "us": [
+            "7",
+            "7.5",
+            "8",
+            "8.5",
+            "9",
+            "9.5",
+            "10",
+            "10.5",
+            "12",
+            "11.5",
+            "11",
+            "12.5",
+            "13"
+          ],
+          "uk": []
+        },
+        "images": [
+          "assets/1796764540805-IMG_4943.jpeg"
+        ],
+        "videos": [],
+        "spec": {
+          "suela": "FG",
+          "terreno": "Césped natural firme ",
+          "peso": "186 gr.",
+          "coleccion": "‘Icons Reborns’"
+        }
+      },
+      {
+        "id": "axj438g",
+        "name": "Adidas Predator Elite FT SG ‘Icons Reborns’",
+        "colorway": "Azul / Rojo",
+        "color": "#012f7b",
+        "price": 749999,
+        "availableSizes": [],
+        "sizes": {
+          "eu": [
+            "38",
+            "38.5",
+            "39",
+            "39.5",
+            "40",
+            "40.5",
+            "41",
+            "42",
+            "42.5",
+            "43",
+            "44",
+            "44.5",
+            "45",
+            "46"
+          ],
+          "us": [
+            "7",
+            "7.5",
+            "8",
+            "8.5",
+            "9",
+            "9.5",
+            "10",
+            "10.5",
+            "11",
+            "12",
+            "11.5",
+            "13",
+            "12.5"
+          ],
+          "uk": []
+        },
+        "images": [
+          "assets/1796765505025-IMG_4944.jpeg"
+        ],
+        "videos": [],
+        "spec": {
+          "suela": "SG",
+          "terreno": "Césped natural blando",
+          "peso": "216 gr.",
+          "coleccion": "‘Icons Reborns’"
+        }
       }
     ],
     "adidas/copa": [
