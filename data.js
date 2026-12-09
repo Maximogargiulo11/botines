@@ -11,6 +11,106 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "ojf0xkb",
+      "slug": "el-ultimo-lanzamiento-de-hypervenom-rgn-de-nike-esta-abriendo-el-apetito-por-mas",
+      "brand": "Nike",
+      "category": "LANZAMIENTO",
+      "title": "El último lanzamiento de Hypervenom RGN de Nike ¡está abriendo el apetito por más! ☠️",
+      "excerpt": "",
+      "date": "09 de Diciembre de 2026",
+      "cover": "assets/1796835560745-IMG_4966.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "video",
+          "id": "2gng2ng",
+          "src": "assets/1796835616088-AQP0d0Ja4fTPoEed7WEUza5sg7VbCu9dQItrOHhLAzVnx7oO0RbD5WY6MH9hM6-Ms8c7_YhRBvB7LkK7f36SoxBDFY5bArFBeYFaeYo.mp4"
+        },
+        {
+          "type": "text",
+          "id": "ir4li3z",
+          "content": "¡El Nike Hypervenom está de vuelta! ¡otra vez! Sí, después de los dos lanzamientos de RGN del año pasado, Nike ha traído oficialmente de vuelta el icónico Hypervenom 2013 una vez más, esta vez en un nuevo color que invierte el aspecto icónico que Neymar usó en la Copa del Mundo de 2014."
+        },
+        {
+          "type": "video",
+          "id": "rlpaogt",
+          "src": "assets/1796835632705-AQNF2RvIEbtbrbUMO9gGxdAwsf22jF0gTz-6Xv3wnXv-aHEmhBSMgy__PBvkVO8hi7hT2UBO1sT01Ccv-JAQfvlvd-Hg3d9GNB-VjaE.mp4"
+        },
+        {
+          "type": "text",
+          "id": "fv3lrco",
+          "content": "La revolución RGN de Nike ha estado haciendo un buen trabajo al profundizar en los archivos, trayendo de vuelta algunos clásicos absolutos y reequiparlos para el juego moderno. Ya tuvimos varios Mercurials y dos versiones del Hypervenom el año pasado, pero parece que Nike aún no ha terminado con este último: entra el nuevo color \"Volt Glow/Gold/Black\"."
+        },
+        {
+          "type": "image",
+          "id": "o9314w8",
+          "src": "assets/1796835599283-IMG_4967.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "wyte72s",
+          "content": "Para apreciar por qué otro renacimiento de Hypervenom es tan importante, vale la pena recordar lo bastante considerables que el original tuvo que rellenar: cuando el Hypervenom llegó por primera vez en 2013, se le encargó reemplazar al legendario T90. Dado el estado a los ojos de tantos entusiastas, eso siempre iba a ser un acto difícil de seguir. Pero en lugar de simplemente retomar donde lo dejó su predecesor, el Hypervenom se lavó una identidad propia."
+        },
+        {
+          "type": "text",
+          "id": "fk5t0fm",
+          "content": "Donde el T90 había construido su reputación en torno a la potencia y la precisión, el Hypervenom tenía que ver con la agilidad, el instinto y el movimiento impredecible del atacante moderno. Era un botín diseñado para jugadores que podían crear algo de la nada, cambiando de dirección en un instante antes de dar el golpe asesino. Y con su distintiva parte superior de panal ‘NikeSkin’ y su llamativo color de lanzamiento, que ciertamente se veía bien."
+        },
+        {
+          "type": "text",
+          "id": "hnzaje2",
+          "content": "Tampoco tardó mucho en establecerse como un icono moderno. Neymar Jr. fue posiblemente su embajador más reconocible, pero se le unió una impresionante colección de talentos ofensivos, incluidos Wayne Rooney, Robert Lewandowski, Harry Kane, Gonzalo Higuaín, Mario Gómez y Alexis Sánchez. ¿Recordás alguno más?"
+        },
+        {
+          "type": "text",
+          "id": "zcas6in",
+          "content": "A través de los 19 colores lanzados durante la vida útil del modelo original, el Hypervenom se convirtió en un espectáculo familiar en los escenarios más grandes del fútbol, ganándose un lugar en los corazones de los entusiastas de las botas a lo largo del camino."
+        },
+        {
+          "type": "text",
+          "id": "wmo7rxp",
+          "content": "Lo que nos lleva de vuelta perfectamente al último lanzamiento. Para esta nueva edición de RGN, Nike ha invertido esencialmente los colores de ese memorable look de la Copa del Mundo Brasil de 2014, cambiando la parte superior predominantemente dorada por una base verde vibrante, completa con un Swoosh dorado y detalles en negro contrastes. Es un cambio simple, pero que funciona particularmente bien, ofreciendo algo fresco mientras mantiene una conexión inconfundible con uno de los momentos más famosos del Hypervenom."
+        },
+        {
+          "type": "text",
+          "id": "2pmrop5",
+          "content": "A comparación de los lanzamientos anteriores de RGN, también hay una mezcla bienvenida de lo antiguo y lo nuevo bajo el capó. El botín conserva la exclusiva parte superior de nido de abeja NikeSkin del original de 2013, preservando gran parte de lo que hizo que la primera generación fuera tan distintiva, al tiempo que la combina con la muy favorecida placa de suela Hypervenom 3. Es una combinación que reúne el atractivo estético del original con una configuración de rendimiento más moderna, dando a los fans un poco de nostalgia sin tener que sacrificar los beneficios de la nueva tecnología."
+        },
+        {
+          "type": "text",
+          "id": "jy421yy",
+          "content": "Por supuesto, todos estos lanzamientos de RGN solo han añadido combustible a los rumores de que el Hypervenom podría hacer un regreso a tiempo completo a la línea principal de botines de Nike en un futuro no muy lejano (2027). Nada oficial todavía, pero con el apetito por el original claramente todavía ahí, es fácil ver por qué la idea está cobrando impulso."
+        },
+        {
+          "type": "text",
+          "id": "m88itr4",
+          "content": "Por ahora, sin embargo, estaremos encantados de hacer otro viaje por el carril de la memoria con una de las mejores creaciones de Nike. ¡Que sigan viniendo!"
+        },
+        {
+          "type": "text",
+          "id": "xllbpi5",
+          "content": "🛒 Disponibles a partir del Jueves 10 de Diciembre en Botines Alta Gama Córdoba."
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "r6qnmvw",
       "slug": "adidas-revela-la-nueva-generacion-de-predator-con-la-edicion-especial-icons-reborn",
       "brand": "Adidas",
