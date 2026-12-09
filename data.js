@@ -11,6 +11,74 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "9tmbnio",
+      "slug": "la-tecnologia-y-la-artesania-de-lightspray-se-unen-para-el-ultimo-par-de-kylian-mbappe",
+      "brand": "",
+      "category": "NOVEDAD",
+      "title": "La tecnología y la artesanía de LightSpray se unen para el último par de Kylian Mbappé 🪡",
+      "excerpt": "",
+      "date": "09 de Diciembre de 2026",
+      "cover": "assets/1796857520818-IMG_5014.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "text",
+          "id": "9v7k7b9",
+          "content": "Trabajo ligero de LightSpray para Kylian Mbappé."
+        },
+        {
+          "type": "video",
+          "id": "p7vgva7",
+          "src": "assets/1796857658438-AQN5oaFJPRNJab1-NyV3-8EClNXcqCQYv0ZTmo8Io4okoqq0idV3ahJzsi_gmS26zoHPnXUoRVSimDwgDk9GcwVbfaiJ9_-znvmIHG4.mp4"
+        },
+        {
+          "type": "text",
+          "id": "d3ftv87",
+          "content": "La decime iteración, hasta ahora 🔜"
+        },
+        {
+          "type": "image-pair",
+          "id": "s711va8",
+          "left": {
+            "src": "assets/1796857550606-IMG_5012.jpeg"
+          },
+          "right": {
+            "src": "assets/1796857560028-IMG_5013.jpeg"
+          }
+        },
+        {
+          "type": "text",
+          "id": "7ivlnxe",
+          "content": "ON-DCPT-KM…🤔"
+        },
+        {
+          "type": "text",
+          "id": "kym2kqn",
+          "content": "#DreamOn #LightSpray"
+        },
+        {
+          "type": "text",
+          "id": "zayo2ng",
+          "content": "🛒 Próximamente en Botines Alta Gama Córdoba."
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "ojf0xkb",
       "slug": "el-ultimo-lanzamiento-de-hypervenom-rgn-de-nike-esta-abriendo-el-apetito-por-mas",
       "brand": "Nike",
