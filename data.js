@@ -11,6 +11,171 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "yd9kjmn",
+      "slug": "nike-y-el-exclusivo-paquete-london-is-ours-para-las-jugadoras-de-chelsea-y-london-city",
+      "brand": "Nike",
+      "category": "NOVEDAD",
+      "title": "Nike y el exclusivo paquete ‘London Is Ours’ para las jugadoras de Chelsea y London City 👸",
+      "excerpt": "",
+      "date": "Jueves 10 de Diciembre de 2026",
+      "cover": "assets/1796921374620-IMG_5029.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "text",
+          "id": "025kuzj",
+          "content": "Antes del choque femenino del Chelsea con las Leonas de la Ciudad de Londres en Stamford Bridge el Sábado 12 de Diciembre, la marca del Swoosh ha presentado un paquete ‘London Is Ours’, aportando una explosión de color y energía al último derbi de la capital. "
+        },
+        {
+          "type": "text",
+          "id": "2bo7vvh",
+          "content": "Aparentemente Londres está llamando, y Nike, al parecer, está respondiendo con estilo."
+        },
+        {
+          "type": "image",
+          "id": "iicg7uz",
+          "src": "assets/1796921467058-IMG_5037.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "uapeiqc",
+          "content": "Después de su ascenso la temporada pasada y la enorme inversión del equipo desde entonces, London City Lionesses son una fuerza adecuada en la WSL. "
+        },
+        {
+          "type": "text",
+          "id": "b3iao75",
+          "content": "Pero no puedes pasear por la escena sin que los clientes habituales tengan algo que decir sobre las cosas. Y así, cuando el Chelsea es el anfitrión de las Leonas este fin de semana, parece que hay un poco de dominio que resolver. "
+        },
+        {
+          "type": "text",
+          "id": "flh94w4",
+          "content": "Con eso en mente, Nike ha buscado capturar la energía de la ocasión con una colección de botas de edición especial que celebra la ciudad, su cultura futbolística y los aficionados que lo dan vida. "
+        },
+        {
+          "type": "text",
+          "id": "sigfd1i",
+          "content": "Así que echemos un vistazo más de cerca, ¿de acuerdo?"
+        },
+        {
+          "type": "image-pair",
+          "id": "el0ogqp",
+          "left": {
+            "src": "assets/1796921623539-IMG_5024.jpeg"
+          },
+          "right": {
+            "src": "assets/1796921678472-IMG_5022.jpeg"
+          }
+        },
+        {
+          "type": "image-pair",
+          "id": "cauv2qt",
+          "left": {
+            "src": "assets/1796921703881-IMG_5027.jpeg"
+          },
+          "right": {
+            "src": "assets/1796921710997-IMG_5038.jpeg"
+          }
+        },
+        {
+          "type": "text",
+          "id": "vw6yxxm",
+          "content": "Creado exclusivamente para el encuentro del sábado, el paquete 'London Is Ours' ve azules eléctricos, rojos vivos y púrpuras radiantes chocan a través de una llamativa impresión de energía radial. "
+        },
+        {
+          "type": "image",
+          "id": "gyfk9a8",
+          "src": "assets/1796921825885-IMG_5035.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "image-pair",
+          "id": "7k8kane",
+          "left": {
+            "src": "assets/1796921851858-IMG_5039.jpeg"
+          },
+          "right": {
+            "src": "assets/1796921859555-IMG_5028.jpeg"
+          }
+        },
+        {
+          "type": "image",
+          "id": "brb9276",
+          "src": "assets/1796921868518-IMG_5023.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "fbzvggh",
+          "content": "Pero no se trata solo de la estética llamativa. Nike ha trabajado en algunos detalles a medida en la colección, dando a las botas una conexión con la ocasión. Cada par presenta la fecha del partido y el código postal de Stamford Bridge, junto con forros de calcetines personalizados que llevan el gráfico de las tapas previas al partido especialmente diseñadas. También hay un guiño a las identidades de ambos clubes, con los lemas \"Never Done\" del Chelsea y \"Expect Everything\" de London City Lionesses, incorporados en los diseños."
+        },
+        {
+          "type": "video",
+          "id": "c0kn8a5",
+          "src": "assets/1796921934462-AQOBR4_II7gz4Xrgkvgus1Al5bAkxhdEC0ySvCMTelLEZi0_JfXLTYfiwMfkC3XJtfbq2_rJ_xSCvkQtiY6qRVojnvTy5Xb_c30xz78.mp4"
+        },
+        {
+          "type": "text",
+          "id": "u8u5fz2",
+          "content": "Llevando las cosas más allá del campo, Nike también ha creado tops pre-match a medida y looks de viaje para ambos lados, ampliando la dirección creativa a lo largo de toda la experiencia del día del partido. Desde el momento en que los jugadores llegan a Stamford Bridge hasta el primer silbato, la colección aporta un sentido de ocasión a un partido que ya lleva mucha intriga."
+        },
+        {
+          "type": "image",
+          "id": "4yg1hdu",
+          "src": "assets/1796921966304-IMG_5026.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "35v6n7z",
+          "content": "El paquete ‘London Is Ours’ será usado por los atletas de Nike solo para este partido, añadiendo una capa extra al choque."
+        },
+        {
+          "type": "image",
+          "id": "l8myxg4",
+          "src": "assets/1796922035357-IMG_5036.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "image",
+          "id": "sslrldm",
+          "src": "assets/1796922043710-IMG_5040.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "xyybjwc",
+          "content": "🛒 Disponibles a partir del Sábado 12 de Diciembre en Botines Alta Gama Córdoba."
+        },
+        {
+          "type": "text",
+          "id": "86rjh6l",
+          "content": "⏰ ¡Sólo por 72 horas!"
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "v83trrq",
       "slug": "notas-del-on-dcpt-km1010-por-kylian-mbappe",
       "brand": "",
