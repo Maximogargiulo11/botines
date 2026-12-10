@@ -11,6 +11,81 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "v83trrq",
+      "slug": "notas-del-on-dcpt-km1010-por-kylian-mbappe",
+      "brand": "",
+      "category": "LANZAMIENTO",
+      "title": "Notas del ON-DCPT-KM1010, por Kylian Mbappé ✍️",
+      "excerpt": "",
+      "date": "10 de Diciembre de 2026",
+      "cover": "assets/1796914843815-IMG_5017.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "text",
+          "id": "nddg804",
+          "content": "- Modo oscuro activado."
+        },
+        {
+          "type": "text",
+          "id": "kj86n7j",
+          "content": "- El filamento de spray negro se sostiene."
+        },
+        {
+          "type": "text",
+          "id": "zmxl797",
+          "content": "- Tracción y velocidad A+"
+        },
+        {
+          "type": "text",
+          "id": "wrgzlek",
+          "content": "- Miraré con ojos frescos en 2027…"
+        },
+        {
+          "type": "image",
+          "id": "gwdr14l",
+          "src": "assets/1796914919375-IMG_5015.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "image-pair",
+          "id": "us4lh0t",
+          "left": {
+            "src": "assets/1796914930279-IMG_5018.jpeg"
+          },
+          "right": {
+            "src": "assets/1796914936571-IMG_5016.jpeg"
+          }
+        },
+        {
+          "type": "text",
+          "id": "40zj5to",
+          "content": "#DreamOn #LightSpray"
+        },
+        {
+          "type": "text",
+          "id": "u53iwyd",
+          "content": "🛒 Próximamente en Botines Alta Gama Córdoba."
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "9tmbnio",
       "slug": "la-tecnologia-y-la-artesania-de-lightspray-se-unen-para-el-ultimo-par-de-kylian-mbappe",
       "brand": "",
@@ -415,7 +490,7 @@ window.BAG_DATA = {
       "imagenCarruselWidth": "",
       "imagenCarruselHeight": "",
       "coverVideo": "",
-      "featured": true,
+      "featured": false,
       "sizesUS": [],
       "sizesUK": [],
       "contentBlocks": [
