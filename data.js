@@ -11,6 +11,79 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "i9qramr",
+      "slug": "radar-semanal-bagc",
+      "brand": "",
+      "category": "EDITORIAL",
+      "title": "Radar semanal BAGC",
+      "excerpt": "El mercado de botines se renueva: Adidas recupera clásicos, Nike apuesta por la nostalgia y Mizuno presenta novedades para 2027.",
+      "date": "14 de Diciembre de 2026",
+      "cover": "assets/1797278625554-B897F54E-E3BE-49FD-8D83-BB9B06E772B2.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "text",
+          "id": "m17hkbp",
+          "content": "El mercado internacional de botines comienza a anticipar lo que será un 2027 marcado por regresos históricos, ediciones especiales y nuevas apuestas de las principales marcas deportivas."
+        },
+        {
+          "type": "text",
+          "id": "dgv4fqs",
+          "content": "Uno de los grandes protagonistas es Adidas, que presentó la nueva generación Predator 27 bajo el concepto ‘Icons Reborn’, recuperando elementos estéticos de las legendarias Predator Precision del 2000. "
+        },
+        {
+          "type": "text",
+          "id": "yu3vb50",
+          "content": "Además, la marca apuesta por el regreso de AdiPure, una familia que recupera la esencia del botín clásico y que ocupará el lugar de Copa Pure 4."
+        },
+        {
+          "type": "text",
+          "id": "1wkrr82",
+          "content": "Por su parte, Nike continúa generando expectativa con el regreso de Hypervenom a través de nuevas ediciones Phantom RGN, inspiradas en el icónico modelo original de 2013."
+        },
+        {
+          "type": "text",
+          "id": "dodd5ci",
+          "content": "La marca del swoosh también presentó el pack ‘London Is Ours’, una colección especial vinculada al fútbol femenino que reúne diferentes siluetas de sus principales líneas, tras el clásico de Londres entre Chelsea y London City."
+        },
+        {
+          "type": "text",
+          "id": "zv7ttnj",
+          "content": "En paralelo, Mizuno sigue fortaleciendo su presencia con nuevas versiones de Alpha III y Morelia Neo V, apostando por diseños renovados y combinaciones de colores que buscan diferenciarse dentro del mercado, con la implementación de la famosa “botita”."
+        },
+        {
+          "type": "text",
+          "id": "gh62ot9",
+          "content": "De cara a enero de 2027, las expectativas también están puestas en los próximos lanzamientos de las principales marcas, con nuevas colecciones, además de posibles ediciones especiales que buscarán captar la atención de los futbolistas y coleccionistas."
+        },
+        {
+          "type": "text",
+          "id": "ex3hife",
+          "content": "Desde BAGC observamos tres tendencias claras: el regreso de modelos históricos, el crecimiento de las ediciones limitadas y la constante renovación tecnológica y estética de las principales familias de botines. Un escenario que presenta nuevas oportunidades comerciales y confirma que el mercado evoluciona mucho más allá del rendimiento dentro de la cancha."
+        },
+        {
+          "type": "text",
+          "id": "vbyw3rv",
+          "content": "El 2027 promete grandes novedades. En BAGC seguimos cada lanzamiento, filtración y movimiento de las principales marcas para acercarte las últimas tendencias del universo de los botines."
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "yd9kjmn",
       "slug": "nike-y-el-exclusivo-paquete-london-is-ours-para-las-jugadoras-de-chelsea-y-london-city",
       "brand": "Nike",
