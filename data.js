@@ -13339,7 +13339,7 @@ window.BAG_DATA = {
         "name": "Adidas Predator Elite FG",
         "colorway": "Rosa / Negro",
         "color": "#e63b7a",
-        "price": 509999,
+        "price": 529999,
         "availableSizes": [
           "38",
           "38.5",
@@ -13404,7 +13404,7 @@ window.BAG_DATA = {
         "name": "Adidas Predator Elite FT FG",
         "colorway": "Rosa / Negro",
         "color": "#e63b7a",
-        "price": 519999,
+        "price": 529999,
         "availableSizes": [
           "38",
           "38.5",
@@ -13469,7 +13469,7 @@ window.BAG_DATA = {
         "name": "Adidas Predator Elite FG",
         "colorway": "Blanco ",
         "color": "#ffffff",
-        "price": 509999,
+        "price": 529999,
         "availableSizes": [],
         "sizes": {
           "eu": [
@@ -13520,7 +13520,7 @@ window.BAG_DATA = {
         "name": "Adidas Predator Elite FT FG ",
         "colorway": "Blanco",
         "color": "#ffffff",
-        "price": 519999,
+        "price": 529999,
         "availableSizes": [],
         "sizes": {
           "eu": [
@@ -13544,7 +13544,15 @@ window.BAG_DATA = {
             "12",
             "12.5",
             "13",
-            "9"
+            "9",
+            "7.5",
+            "8",
+            "8.5",
+            "9.5",
+            "10",
+            "10.5",
+            "11",
+            "11.5"
           ],
           "uk": []
         },
@@ -13920,7 +13928,7 @@ window.BAG_DATA = {
         "name": "Adidas Predator Elite FT FG ",
         "colorway": "Gris / Rojo",
         "color": "#333333",
-        "price": 519999,
+        "price": 529999,
         "availableSizes": [],
         "sizes": {
           "eu": [
@@ -13939,9 +13947,7 @@ window.BAG_DATA = {
             "45",
             "46"
           ],
-          "us": [
-            "8"
-          ],
+          "us": [],
           "uk": []
         },
         "images": [
@@ -14054,7 +14060,7 @@ window.BAG_DATA = {
         "name": "Adidas Predator Elite FG ‘Final Rush’",
         "colorway": "Negro / Menta",
         "color": "#1fffa1",
-        "price": 569999,
+        "price": 529999,
         "availableSizes": [],
         "sizes": {
           "eu": [
@@ -14262,7 +14268,7 @@ window.BAG_DATA = {
         "name": "Adidas Predator Elite FT FG ‘David Beckham’",
         "colorway": "Blanco / Rojo",
         "color": "#ffffff",
-        "price": 659999,
+        "price": 749999,
         "availableSizes": [],
         "sizes": {
           "eu": [
@@ -14281,17 +14287,7 @@ window.BAG_DATA = {
             "45",
             "46"
           ],
-          "us": [
-            "8",
-            "8.5",
-            "7.5",
-            "7",
-            "9",
-            "9.5",
-            "11",
-            "10.5",
-            "10"
-          ],
+          "us": [],
           "uk": []
         },
         "images": [
@@ -14310,7 +14306,7 @@ window.BAG_DATA = {
         "name": "Adidas Predator Elite FT FG ‘Y-3’",
         "colorway": "Negro / Amarillo",
         "color": "#000000",
-        "price": 659999,
+        "price": 749999,
         "availableSizes": [],
         "sizes": {
           "eu": [
@@ -14329,19 +14325,7 @@ window.BAG_DATA = {
             "45",
             "46"
           ],
-          "us": [
-            "7",
-            "7.5",
-            "9",
-            "8.5",
-            "8",
-            "9.5",
-            "10",
-            "10.5",
-            "11",
-            "11.5",
-            "12"
-          ],
+          "us": [],
           "uk": []
         },
         "images": [
