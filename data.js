@@ -11,6 +11,64 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "lu96oox",
+      "slug": "listos-para-sydney-jor-schertenleib",
+      "brand": "",
+      "category": "NOVEDAD",
+      "title": "Listos para Sydney Jor Schertenleib",
+      "excerpt": "",
+      "date": "14 de Diciembre de 2026",
+      "cover": "assets/1797428072450-IMG_5078.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "text",
+          "id": "t7mcuvw",
+          "content": "Nuevos botines On Football para la jugadora suiza del Barcelona Women FC, en versión Laceless (sin cordones)."
+        },
+        {
+          "type": "image-pair",
+          "id": "7zeb1ob",
+          "left": {
+            "src": "assets/1797428104802-IMG_5079.jpeg"
+          },
+          "right": {
+            "src": "assets/1797428111272-IMG_5080.jpeg"
+          }
+        },
+        {
+          "type": "text",
+          "id": "1i7l106",
+          "content": "ON-DCPT-SJS010"
+        },
+        {
+          "type": "text",
+          "id": "2dc24br",
+          "content": "#DreamOn #LightSpray"
+        },
+        {
+          "type": "text",
+          "id": "yxp39p6",
+          "content": "🛒 Próximamente en Botines Alta Gama Córdoba."
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "i9qramr",
       "slug": "radar-semanal-bagc",
       "brand": "",
