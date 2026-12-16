@@ -11775,7 +11775,7 @@ window.BAG_DATA = {
         "name": "Nike Phantom Hypervenom I RGN FG SE ‘Volt/Glow’",
         "colorway": "Verde flúor ",
         "color": "#96d35f",
-        "price": 769999,
+        "price": 849999,
         "availableSizes": [],
         "sizes": {
           "eu": [
@@ -11794,14 +11794,31 @@ window.BAG_DATA = {
             "45",
             "46"
           ],
-          "us": [],
-          "uk": []
+          "us": [
+            "8",
+            "8.5",
+            "9",
+            "9.5",
+            "10",
+            "10.5",
+            "11",
+            "11.5",
+            "12"
+          ],
+          "uk": [
+            "7",
+            "7.5",
+            "8",
+            "8.5",
+            "9",
+            "9.5",
+            "10",
+            "10.5",
+            "11"
+          ]
         },
         "images": [
-          "assets/1796838877974-IMG_4985.jpeg",
-          "assets/1796838885182-IMG_4986.jpeg",
-          "assets/1796838890947-IMG_4987.jpeg",
-          "assets/1796838896744-IMG_4988.jpeg"
+          "assets/1797442221856-IMG_6223.jpeg"
         ],
         "videos": [],
         "spec": {
