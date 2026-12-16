@@ -15032,7 +15032,7 @@ window.BAG_DATA = {
         "name": "Adidas Copa Pure 4 Elite FG ‘Final Rush’",
         "colorway": "Negro / Menta",
         "color": "#41ffa5",
-        "price": 569999,
+        "price": 529999,
         "availableSizes": [],
         "sizes": {
           "eu": [
