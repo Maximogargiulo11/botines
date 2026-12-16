@@ -15084,7 +15084,7 @@ window.BAG_DATA = {
         "name": "Adidas AdiPure Elite FG",
         "colorway": "Blanco / Amarillo Flúor ",
         "color": "#ffffff",
-        "price": 549999,
+        "price": 529999,
         "availableSizes": [],
         "sizes": {
           "eu": [
@@ -15134,7 +15134,7 @@ window.BAG_DATA = {
         "name": "Adidas AdiPure Elite SG",
         "colorway": "Blanco / Amarillo flúor ",
         "color": "#ffffff",
-        "price": 579999,
+        "price": 539999,
         "availableSizes": [],
         "sizes": {
           "eu": [
