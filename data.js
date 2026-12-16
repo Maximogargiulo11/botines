@@ -14674,7 +14674,7 @@ window.BAG_DATA = {
         "name": "Adidas Copa Pure 4 Elite FG",
         "colorway": "Rosa / Blanco",
         "color": "#e63b7a",
-        "price": 509999,
+        "price": 529999,
         "availableSizes": [
           "38",
           "38.5",
@@ -14740,7 +14740,7 @@ window.BAG_DATA = {
         "name": "Adidas Copa Pure 4 Elite FG",
         "colorway": "Blanco",
         "color": "#ffffff",
-        "price": 509999,
+        "price": 529999,
         "availableSizes": [],
         "sizes": {
           "eu": [
@@ -14764,7 +14764,14 @@ window.BAG_DATA = {
             "9",
             "9.5",
             "10",
-            "12.5"
+            "12.5",
+            "8.5",
+            "8",
+            "7.5",
+            "10.5",
+            "12",
+            "11.5",
+            "11"
           ],
           "uk": []
         },
