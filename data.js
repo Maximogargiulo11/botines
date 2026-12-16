@@ -11,6 +11,79 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "zfvxl6w",
+      "slug": "finalmente-tocan-el-campo-de-juego",
+      "brand": "",
+      "category": "NOVEDAD",
+      "title": "¡Finalmente tocan el campo de juego! 🙌",
+      "excerpt": "",
+      "date": "15 de Diciembre de 2026",
+      "cover": "assets/1797428248091-IMG_5072.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "text",
+          "id": "ounf03n",
+          "content": "Prueba en cancha de los nuevos botines de On Football para Sydney Jor Schertenleib, teniendo en cuenta que sería la primera versión Laceless (sin cordones)."
+        },
+        {
+          "type": "video",
+          "id": "mj0pm7w",
+          "src": "assets/1797428376816-snapgram.io_bix99c6c8jdf.mp4"
+        },
+        {
+          "type": "video",
+          "id": "c3cjsal",
+          "src": "assets/1797428387983-snapgram.io_itp5rxy58ucc.mp4"
+        },
+        {
+          "type": "video",
+          "id": "42zqtlw",
+          "src": "assets/1797428400865-snapgram.io_p9zgzqhhhhju.mp4"
+        },
+        {
+          "type": "video",
+          "id": "9dj4d8b",
+          "src": "assets/1797428412252-snapgram.io_qgjkgr20t2du.mp4"
+        },
+        {
+          "type": "video",
+          "id": "sz1qup8",
+          "src": "assets/1797428432852-snapgram.io_exsu9adb4yx8.mp4"
+        },
+        {
+          "type": "text",
+          "id": "hjpp08g",
+          "content": "ON-DCPT-SJS010"
+        },
+        {
+          "type": "text",
+          "id": "obt1yu9",
+          "content": "#DreamOn #LightSpray"
+        },
+        {
+          "type": "text",
+          "id": "8x0cqpz",
+          "content": "🛒 Próximamente en Botines Alta Gama Córdoba."
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "lu96oox",
       "slug": "listos-para-sydney-jor-schertenleib",
       "brand": "",
