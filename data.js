@@ -12326,7 +12326,7 @@ window.BAG_DATA = {
         "name": "Adidas F50 Hyperfast Elite FG",
         "colorway": "Rosa",
         "color": "#e63b7a",
-        "price": 509999,
+        "price": 529999,
         "availableSizes": [
           "38.5",
           "39",
@@ -12407,7 +12407,7 @@ window.BAG_DATA = {
         "name": "Adidas F50 Hyperfast Elite LL FG ",
         "colorway": "Rosa",
         "color": "#e63b7a",
-        "price": 509999,
+        "price": 529999,
         "availableSizes": [
           "38",
           "38.5",
@@ -12536,7 +12536,7 @@ window.BAG_DATA = {
         "name": "Adidas F50 Hyperfast Elite FG",
         "colorway": "Blanco",
         "color": "#ffffff",
-        "price": 509999,
+        "price": 529999,
         "availableSizes": [],
         "sizes": {
           "eu": [
@@ -12561,7 +12561,13 @@ window.BAG_DATA = {
             "9",
             "10",
             "12",
-            "12.5"
+            "12.5",
+            "7.5",
+            "8.5",
+            "9.5",
+            "10.5",
+            "11",
+            "11.5"
           ],
           "uk": []
         },
@@ -12582,7 +12588,7 @@ window.BAG_DATA = {
         "name": "Adidas F50 Hyperfast Elite LL FG",
         "colorway": "Blanco ",
         "color": "#ffffff",
-        "price": 509999,
+        "price": 529999,
         "availableSizes": [],
         "sizes": {
           "eu": [
@@ -13029,7 +13035,7 @@ window.BAG_DATA = {
         "name": "Adidas F50 Hyperfast Elite FG ‘Final Rush’",
         "colorway": "Menta",
         "color": "#56ff95",
-        "price": 519999,
+        "price": 529999,
         "availableSizes": [],
         "sizes": {
           "eu": [
@@ -13081,7 +13087,7 @@ window.BAG_DATA = {
         "name": "Adidas F50 Hyperfast Elite LL FG ‘Final Rush’",
         "colorway": "Menta",
         "color": "#00fa95",
-        "price": 579999,
+        "price": 629999,
         "availableSizes": [],
         "sizes": {
           "eu": [
@@ -13133,7 +13139,7 @@ window.BAG_DATA = {
         "name": "Adidas F50 Hyperfast Elite SG ‘Final Rush’",
         "colorway": "Menta",
         "color": "#2effaa",
-        "price": 639999,
+        "price": 649999,
         "availableSizes": [],
         "sizes": {
           "eu": [
@@ -13237,7 +13243,7 @@ window.BAG_DATA = {
         "name": "Adidas F50 Elite FG Tunit Messi ‘Fútbol y Familia’",
         "colorway": "Rojo",
         "color": "#cf0000",
-        "price": 599999,
+        "price": 539999,
         "availableSizes": [],
         "sizes": {
           "eu": [
@@ -13287,7 +13293,7 @@ window.BAG_DATA = {
         "name": "Adidas F50 Elite FG ‘Y-3’",
         "colorway": "Azul",
         "color": "#0042a9",
-        "price": 659999,
+        "price": 749999,
         "availableSizes": [],
         "sizes": {
           "eu": [
@@ -13306,19 +13312,7 @@ window.BAG_DATA = {
             "45",
             "46"
           ],
-          "us": [
-            "7",
-            "7.5",
-            "8",
-            "8.5",
-            "9",
-            "9.5",
-            "10",
-            "10.5",
-            "11",
-            "11.5",
-            "12"
-          ],
+          "us": [],
           "uk": []
         },
         "images": [
