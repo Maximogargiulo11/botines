@@ -11835,7 +11835,7 @@ window.BAG_DATA = {
         "name": "Nike Tiempo Maestro Elite FG",
         "colorway": "Rosa",
         "color": "#e63b7a",
-        "price": 539999,
+        "price": 529999,
         "availableSizes": [
           "39.5",
           "39",
@@ -12004,7 +12004,7 @@ window.BAG_DATA = {
         "name": "Nike Tiempo Maestro FG",
         "colorway": "Blanco / Rojo",
         "color": "#ffffff",
-        "price": 629999,
+        "price": 599999,
         "availableSizes": [],
         "sizes": {
           "eu": [
