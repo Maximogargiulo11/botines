@@ -11,6 +11,237 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "h0ko071",
+      "slug": "el-iconico-magista-obra-de-nike-regresa-en-og-volthyper-punch",
+      "brand": "Nike",
+      "category": "NOVEDAD",
+      "title": "El icónico Magista Obra de Nike regresa en OG ‘Volt/Hyper Punch’ 😲",
+      "excerpt": "Pocos botines de fútbol han dejado una impresión en el juego moderno como estos. ",
+      "date": "17 de Diciembre de 2026",
+      "cover": "assets/1797537878400-IMG_5092.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "text",
+          "id": "wqf6pbn",
+          "content": "Presentado por primera vez antes de la Copa Mundial de la FIFA 2014, en Brasil, el innovador Flyknit ayudó a marcar el comienzo de una nueva era para el juego, haciendo que su distintiva construcción de cuello alto y sus vibrantes colores fueran reconocibles al instante."
+        },
+        {
+          "type": "text",
+          "id": "hwbe8w3",
+          "content": "Ahora, más de una década después de su debut, la silueta icónica se está preparando para un regreso."
+        },
+        {
+          "type": "image-pair",
+          "id": "e2bxa1k",
+          "left": {
+            "src": "assets/1797538247420-Sin_ti_tulo_-_17_de_diciembre_de_2026_a_las_11.48.26-1.png"
+          },
+          "right": {
+            "src": "assets/1797538257709-Sin_ti_tulo_-_17_de_diciembre_de_2026_a_las_11.48.26-2.png"
+          }
+        },
+        {
+          "type": "text",
+          "id": "qv78i7a",
+          "content": "Nosotros podemos informar que Nike Football planea traer de vuelta a la Magista Obra FG OG en su look debut ‘Volt/Black/Hyper Punch/Metallic Gold Grain’ para 2027. "
+        },
+        {
+          "type": "text",
+          "id": "3ap0mne",
+          "content": "La reedición revisita un diseño importante del archivo de arranque del Swoosh mientras continúa la tendencia de actualizar los queridos pares de antaño para el juego de hoy."
+        },
+        {
+          "type": "image",
+          "id": "6e9bp6j",
+          "src": "assets/1797538279160-Sin_ti_tulo_-_17_de_diciembre_de_2026_a_las_11.48.26-4.png",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "wrbqckn",
+          "content": "Las fotos oficiales para el relanzamiento ( bajo el código de artículo de JF5229-770) muestran un retorno en gran medida fiel de la Obra Magista original. "
+        },
+        {
+          "type": "image-pair",
+          "id": "pmcp3e6",
+          "left": {
+            "src": "assets/1797538290018-Sin_ti_tulo_-_17_de_diciembre_de_2026_a_las_11.48.26-5.png"
+          },
+          "right": {
+            "src": "assets/1797538297685-Sin_ti_tulo_-_17_de_diciembre_de_2026_a_las_11.48.26-6.png"
+          }
+        },
+        {
+          "type": "text",
+          "id": "7nv38jw",
+          "content": "La construcción Flyknit de una pieza sigue siendo la pieza central, que se extiende desde el antepié hasta el cuello integrado Dynamic Fit (DF). Distintos patrones texturizados y otros detalles en la bota crean una imagen llamativa que cautivó al público en todas partes a mediados de la década de 2010, y seguramente hará lo mismo en 2027."
+        },
+        {
+          "type": "image",
+          "id": "7irt8or",
+          "src": "assets/1797538310494-Sin_ti_tulo_-_17_de_diciembre_de_2026_a_las_11.48.26-3.png",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "tv6877f",
+          "content": "Un botín de fútbol que cambió el juego."
+        },
+        {
+          "type": "text",
+          "id": "jrzx8cy",
+          "content": "Cuando Nike presentó el Magista en Barcelona el 6 de marzo de 2014 con la ayuda de Andrés Iniesta, estaba claro que la marca estaba expandiendo los horizontes del diseño de botines. "
+        },
+        {
+          "type": "image-pair",
+          "id": "x3ybsbb",
+          "left": {
+            "src": "assets/1797538367565-IMG_5113.jpeg"
+          },
+          "right": {
+            "src": "assets/1797538373958-IMG_5114.jpeg"
+          }
+        },
+        {
+          "type": "text",
+          "id": "a8no7zt",
+          "content": "Desarrollado durante cuatro años con la aportación de algunos de los principales jugadores ofensivos del mundo, el Magista se construyó en torno a una idea simple: acercar el pie a la pelota y dar a los jugadores creativos la libertad de influir en el juego. La Obra Magista fue la pieza central de esa visión. "
+        },
+        {
+          "type": "video",
+          "id": "otxqxy3",
+          "src": "https://youtu.be/vxuIFiGBocM?si=CttzvVgejvUahizx"
+        },
+        {
+          "type": "text",
+          "id": "momaady",
+          "content": "La primera bota de fútbol de Nike en incorporar la tecnología Flyknit, cambió la construcción convencional de lengüeta y parte superior por una construcción de punto de una sola pieza sin costuras. El mencionado collar Dynamic Fit se extendía sobre el tobillo para crear un ajuste similar a un calcetín que se convertiría en una de las características de diseño definitorias de las botas de fútbol modernas."
+        },
+        {
+          "type": "text",
+          "id": "6q21liv",
+          "content": "La construcción de este botín era más que una declaración visual. Flyknit permitió que el Swoosh incorporara áreas de estiramiento, transpirabilidad y soporte directamente en la parte superior, mientras que la tecnología All Conditions Control (ACC) ayudó a mantener un toque constante tanto en condiciones húmedas como secas. Un acabado texturizado por todas pares mejoró aún más las características de contacto de la pelota de la bota, dándole al Magista su apariencia inconfundible e identidad de rendimiento."
+        },
+        {
+          "type": "image",
+          "id": "b6zdtzf",
+          "src": "assets/1797538562492-IMG_5115.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "mlizd46",
+          "content": "Bajo el pie, se desarrolló una configuración de tacos cónicos para soportar el movimiento de rotación y los cambios rápidos de dirección. Fue un enfoque considerado para una bota diseñada en torno a la creación de juego creativo, donde el control cercano, la agilidad y la capacidad de alejarse de los oponentes eran cruciales para su propósito."
+        },
+        {
+          "type": "text",
+          "id": "rb3e8uf",
+          "content": "La llegada del Magista también coincidió con uno de los momentos más importantes del fútbol: se asoció permanentemente con la Copa del Mundo 2014 gracias a la actuación ganadora de Mario Götze en la final contra Argentina."
+        },
+        {
+          "type": "image-pair",
+          "id": "1imeqc2",
+          "left": {
+            "src": "assets/1797538905835-IMG_5133.jpeg"
+          },
+          "right": {
+            "src": "assets/1797538913245-IMG_5134.jpeg"
+          }
+        },
+        {
+          "type": "text",
+          "id": "5sdacdi",
+          "content": "De Magista a Phantom: el próximo capítulo de Nike Football."
+        },
+        {
+          "type": "text",
+          "id": "jvur5k7",
+          "content": "El Magista y el Hypervenom alguna vez ocuparon espacios distintos y complementarios en la línea de Nike Football. "
+        },
+        {
+          "type": "text",
+          "id": "pdgdcx5",
+          "content": "El primero atendió a creadores de juego creativos, mientras que el segundo se dirigió a los jugadores atacantes con énfasis en la agilidad y el acabado. Ese acuerdo finalmente dio paso a la familia Phantom, con el Phantom Vision sucediendo al Magista en 2018 y el Phantom Venom reemplazando al Hypervenom en 2019."
+        },
+        {
+          "type": "image",
+          "id": "znxppuj",
+          "src": "assets/1797538975503-IMG_5094.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "text",
+          "id": "kz1dh9l",
+          "content": "Esa alineación pronto podría cerrar el círculo. "
+        },
+        {
+          "type": "text",
+          "id": "cs60c4k",
+          "content": "Se rumorea que Nike está descontinuando la franquicia Phantom para revivir la serie Hypervenom en 2027. Se espera que Erling Haaland del Manchester City y Michael Olise del Bayern de Múnich enfrenten el regreso de la icónica línea.\nLa posible participación de esta última estrella es particularmente apropiada dado que el internacional francés ha seguido usando botas Hypervenom Phantom III mucho después de su interrupción. "
+        },
+        {
+          "type": "text",
+          "id": "cz1p0ym",
+          "content": "El Swoosh aún no ha confirmado sus cambios de alineación reportados, pero la perspectiva de que Magista e Hypervenom regresen en el mismo período marcaría un capítulo interesante para la marca, uno que los fanáticos acérrrimos han estado pidiendo de una manera similar a lo que ha sucedido con  Adidas Copa y AdiPure."
+        },
+        {
+          "type": "text",
+          "id": "hg0eb4j",
+          "content": "Una recreación fiel con diferencias sutiles."
+        },
+        {
+          "type": "text",
+          "id": "lmfyygo",
+          "content": "A primera vista, la revivida Magista Obra FG de Nike es una recreación 1:1 del original de 2014. La construcción Flyknit que disumue la industria y el collar Dynamic Fit repiten sus funciones, al igual que el \"Volt\" casi fluorescente. Sin embargo, una comparación más cercana revela diferencias sutiles en los tonos de color y detalles seleccionados en la parte superior, incluido el tejido del cuello, el refuerzo de cinta en la columna vertebral y la forma en que se encuentra el Swoosh del lado medial."
+        },
+        {
+          "type": "text",
+          "id": "pwyrayz",
+          "content": "Estos ajustes no son lo suficientemente significativos como para alterar la apariencia familiar de la bota (ni presumiblemente el rendimiento), pero son detalles que los entusiastas y coleccionistas de Magista desde hace mucho tiempo pueden notar. En última instancia, el lanzamiento de primavera de 2027 preserva lo que hizo que el original fuera tan reconocible y mágico."
+        },
+        {
+          "type": "text",
+          "id": "8ry0ky1",
+          "content": "Abriendo la conferencia en la presentación Mark Parker, Presidente de en su momento de Nike, dijo lo siguiente: “Y esto es lo que define Magista: lo que son los botines hoy en día, y lo que serán en un futuro”."
+        },
+        {
+          "type": "text",
+          "id": "u3gbwu0",
+          "content": "Por su parte, además, agregó Denis Dekovic, Director de Diseño de en su momento de Nike Football: “Esto comenzó hace 4 años, cuando acabó el Mundial de Sudáfrica. Miramos hacia adelante y creímos que el Mundial de Brasil era una gran oportunidad y un buen momento para nosotros. El fútbol está cambiando, y tuvimos la visión de hacer algo realmente innovador para los jugadores”. "
+        },
+        {
+          "type": "text",
+          "id": "fyuomug",
+          "content": "\nY para confesar, Phil McCartney , Nike Global VP Of Sport Perfomance (puesto ejecutivo de nivel vicepresidencia global enfocado en la estrategia, el desarrollo y el crecimiento de la línea de productos y marcas de alto rendimiento deportivo de la compañía): “Flyknit se crea porque nos permite llevar la bota más cerca del pie, el pie más cerca de la pelota y eso nos permite que la bota sea una extensión del pie. La forma alta de la bota no es algo que quisiéramos hacer sólo por diseño. Lo que queríamos hacer es asegurarnos que la For,a siguiera a la función, y la función es realmente crear una extensión del pie, que era lo que los jugadores nos decían que necesitaban para jugar con control de alta velocidad”."
+        },
+        {
+          "type": "text",
+          "id": "mk6s5gt",
+          "content": "🛒 Próximamente en Botines Alta Gama Córdoba."
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "zfvxl6w",
       "slug": "finalmente-tocan-el-campo-de-juego",
       "brand": "",
