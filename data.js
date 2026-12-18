@@ -13552,6 +13552,103 @@ window.BAG_DATA = {
           "peso": "186 gr.",
           "coleccion": "‘Y-3’ "
         }
+      },
+      {
+        "id": "6wohg1y",
+        "name": "Adidas F50 Elite SG ‘Born For Goals’",
+        "colorway": "Amarillo flúor ",
+        "color": "#f5ec00",
+        "price": 479999,
+        "availableSizes": [],
+        "sizes": {
+          "eu": [
+            "38",
+            "38.5",
+            "39",
+            "39.5",
+            "40",
+            "40.5",
+            "41",
+            "42",
+            "42.5",
+            "43",
+            "44",
+            "44.5",
+            "45",
+            "46"
+          ],
+          "us": [
+            "7",
+            "7.5",
+            "8",
+            "8.5",
+            "10",
+            "10.5",
+            "11",
+            "12",
+            "12.5"
+          ],
+          "uk": []
+        },
+        "images": [
+          "assets/1797553263590-e80f8957-873d-4c9a-89c4-019887630ad9.jpeg"
+        ],
+        "videos": [],
+        "spec": {
+          "suela": "SG ",
+          "terreno": "Césped natural blando",
+          "peso": "216 gr.",
+          "coleccion": "‘Born For Goals’ Pack"
+        }
+      },
+      {
+        "id": "f48ixy6",
+        "name": "Adidas F50 Elite LL SG ‘Born For Goals’",
+        "colorway": "Amarillo flúor ",
+        "color": "#f5ec00",
+        "price": 479999,
+        "availableSizes": [],
+        "sizes": {
+          "eu": [
+            "38",
+            "38.5",
+            "39",
+            "39.5",
+            "40",
+            "40.5",
+            "41",
+            "42",
+            "42.5",
+            "43",
+            "44",
+            "44.5",
+            "45",
+            "46"
+          ],
+          "us": [
+            "7",
+            "7.5",
+            "8",
+            "9",
+            "10",
+            "10.5",
+            "11",
+            "11.5",
+            "12",
+            "12.5"
+          ],
+          "uk": []
+        },
+        "images": [
+          "assets/1797553376221-42d3741e-2c28-422d-b7b0-9ec922a18d63.jpeg"
+        ],
+        "videos": [],
+        "spec": {
+          "suela": "SG ",
+          "terreno": "Césped natural blando",
+          "peso": "216 gr.",
+          "coleccion": "‘Born For Goals’"
+        }
       }
     ],
     "adidas/predator": [
