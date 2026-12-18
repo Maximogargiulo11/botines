@@ -13647,7 +13647,7 @@ window.BAG_DATA = {
           "suela": "SG ",
           "terreno": "Césped natural blando",
           "peso": "216 gr.",
-          "coleccion": "‘Born For Goals’"
+          "coleccion": "‘Born For Goals’ Pack"
         }
       }
     ],
