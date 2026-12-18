@@ -15661,7 +15661,7 @@ window.BAG_DATA = {
           "uk": []
         },
         "images": [
-          "assets/1797553571249-IMG_6404.webp"
+          "assets/1797554414335-IMG_5139.jpeg"
         ],
         "videos": [],
         "spec": {
