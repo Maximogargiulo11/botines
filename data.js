@@ -14871,6 +14871,100 @@ window.BAG_DATA = {
           "peso": "216 gr.",
           "coleccion": "‘Icons Reborns’"
         }
+      },
+      {
+        "id": "sau8d8f",
+        "name": "Adidas Predator Elite SG ‘Born For Goals’",
+        "colorway": "Rojo",
+        "color": "#b51a00",
+        "price": 479999,
+        "availableSizes": [],
+        "sizes": {
+          "eu": [
+            "38",
+            "38.5",
+            "39",
+            "39.5",
+            "40",
+            "40.5",
+            "41",
+            "42",
+            "42.5",
+            "43",
+            "44",
+            "44.5",
+            "45",
+            "46"
+          ],
+          "us": [
+            "7",
+            "7.5",
+            "8",
+            "8.5",
+            "9",
+            "10.5",
+            "11",
+            "12",
+            "12.5"
+          ],
+          "uk": []
+        },
+        "images": [
+          "assets/1797553029315-5715e8fc-19eb-4a0b-ab56-41b0b96af825.jpeg"
+        ],
+        "videos": [],
+        "spec": {
+          "suela": "SG",
+          "terreno": "Césped natural blando",
+          "peso": "216 gr.",
+          "coleccion": "‘Born For Goals’"
+        }
+      },
+      {
+        "id": "vacm367",
+        "name": "Adidas Predator Elite FT SG ‘Born For Goals’",
+        "colorway": "Rojo",
+        "color": "#b51a00",
+        "price": 479999,
+        "availableSizes": [],
+        "sizes": {
+          "eu": [
+            "38",
+            "38.5",
+            "39",
+            "39.5",
+            "40",
+            "40.5",
+            "41",
+            "42",
+            "42.5",
+            "43",
+            "44",
+            "44.5",
+            "45",
+            "46"
+          ],
+          "us": [
+            "8",
+            "11",
+            "8.5",
+            "10.5",
+            "9",
+            "10",
+            "9.5"
+          ],
+          "uk": []
+        },
+        "images": [
+          "assets/1797553122585-02621d2a-5b79-473f-8511-34d59a6f6ab0.jpeg"
+        ],
+        "videos": [],
+        "spec": {
+          "suela": "Sg",
+          "terreno": "Césped natural blando",
+          "peso": "216 gr.",
+          "coleccion": "‘Born For Goals’"
+        }
       }
     ],
     "adidas/copa": [
