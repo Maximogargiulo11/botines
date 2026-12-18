@@ -15574,6 +15574,102 @@ window.BAG_DATA = {
           "terreno": "Césped natural blando",
           "peso": "216 gr."
         }
+      },
+      {
+        "id": "h59uzr4",
+        "name": "Adidas Copa Pure 4 Elite SG ‘Born For Goals’",
+        "colorway": "Blanco / Rojo",
+        "color": "#ffffff",
+        "price": 479999,
+        "availableSizes": [],
+        "sizes": {
+          "eu": [
+            "38",
+            "38.5",
+            "39",
+            "39.5",
+            "40",
+            "40.5",
+            "41",
+            "42",
+            "42.5",
+            "43",
+            "44",
+            "44.5",
+            "45",
+            "46"
+          ],
+          "us": [
+            "7",
+            "7.5",
+            "8",
+            "9.5",
+            "10",
+            "9",
+            "10.5",
+            "8.5",
+            "11"
+          ],
+          "uk": []
+        },
+        "images": [
+          "assets/1797553472529-4751e904-d1a9-41ee-98f4-6a086a5deeac.jpeg"
+        ],
+        "videos": [],
+        "spec": {
+          "suela": "SG ",
+          "terreno": "Césped natural blando",
+          "peso": "216 gr.",
+          "coleccion": "‘Born For Goals’ Pack"
+        }
+      },
+      {
+        "id": "5mo0ojp",
+        "name": "Adidas Copa Pure 4 Elite LL SG ‘Born For Goals’",
+        "colorway": "Blanco / Rojo",
+        "color": "#ffffff",
+        "price": 479999,
+        "availableSizes": [],
+        "sizes": {
+          "eu": [
+            "38",
+            "38.5",
+            "39",
+            "39.5",
+            "40",
+            "40.5",
+            "41",
+            "42",
+            "42.5",
+            "43",
+            "44",
+            "44.5",
+            "45",
+            "46"
+          ],
+          "us": [
+            "7",
+            "7.5",
+            "8.5",
+            "9",
+            "8",
+            "9.5",
+            "10",
+            "10.5",
+            "11"
+          ],
+          "uk": []
+        },
+        "images": [
+          "assets/1797553571249-IMG_6404.webp"
+        ],
+        "videos": [],
+        "spec": {
+          "suela": "SG",
+          "terreno": "Césped natural blando",
+          "peso": "216 gr.",
+          "coleccion": "‘Born For Goals’ Pack"
+        }
       }
     ],
     "puma/future": [
