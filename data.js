@@ -11,6 +11,89 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "dpxg5pn",
+      "slug": "radar-semanal-bagc",
+      "brand": "",
+      "category": "EDITORIAL",
+      "title": "Radar Semanal BAGC",
+      "excerpt": "El mercado de botines comienza a mirar hacia 2027: lanzamientos, regresos y nuevas tecnologías.",
+      "date": "21 de Diciembre de 2026",
+      "cover": "assets/1797878479288-B897F54E-E3BE-49FD-8D83-BB9B06E772B2.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "text",
+          "id": "pg8tuhy",
+          "content": "La industria del calzado deportivo comienza a anticipar un 2027 cargado de novedades. "
+        },
+        {
+          "type": "text",
+          "id": "3kx8u4n",
+          "content": "Entre los principales movimientos de la semana se destacan nuevos lanzamientos de Adidas, Puma y Mizuno, el posible regreso de Nike Hypervenom y la aparición de tecnologías que buscan transformar el diseño de los botines."
+        },
+        {
+          "type": "text",
+          "id": "5eok03z",
+          "content": "Uno de los acontecimientos más interesantes es la expectativa por el regreso de Hypervenom, una línea histórica que podría volver al mercado en marzo de 2027, con Erling Haaland como una de sus principales figuras. Aunque todavía se trata de información basada en filtraciones, su posible regreso ya despierta interés entre aficionados y coleccionistas."
+        },
+        {
+          "type": "text",
+          "id": "04briel",
+          "content": "Por su parte, Adidas prepara el ‘Stellar Flare’ Pack, previsto para Enero de 2027, con muebles colores en sus líneas Predator, F50 y AdiPure. "
+        },
+        {
+          "type": "text",
+          "id": "p66j54j",
+          "content": "Puma también tendría preparado el ‘Natural Born’ Pack, mientras que Mizuno continúa ampliando su catálogo con nuevas generaciones de Alpha y Morelia."
+        },
+        {
+          "type": "text",
+          "id": "ea4tca6",
+          "content": "En materia de innovación, uno de los movimientos más llamativos llega desde la marca suiza On, que presentó avances de su tecnología LightSpray aplicada a un prototipo de botín sin cordones. Una propuesta que refleja el interés creciente de nuevas marcas por ingresar a un mercado históricamente dominado por grandes fabricantes."
+        },
+        {
+          "type": "text",
+          "id": "ybqisty",
+          "content": "Más allá de los lanzamientos, esta semana deja una tendencia clara: las marcas continúan apostando por recuperar modelos históricos, desarrollar nuevas tecnologías y generar productos con una identidad cada vez más marcada."
+        },
+        {
+          "type": "text",
+          "id": "314sx33",
+          "content": "¿Qué significa esto para el mercado?"
+        },
+        {
+          "type": "text",
+          "id": "qiip7jt",
+          "content": "El comienzo de 2027 podría traer oportunidades interesantes tanto para jugadores como para coleccionistas. Los nuevos lanzamientos, las ediciones especiales y el regreso de modelos reconocidos serán algunos de los factores que habrá que seguir de cerca."
+        },
+        {
+          "type": "text",
+          "id": "o3rmwel",
+          "content": "Desde Botines Alta Gama Córdoba continuaremos monitoreando las novedades, filtraciones y movimientos de las principales marcas para acercar información, análisis y oportunidades a todos los apasionados por los botines de fútbol."
+        },
+        {
+          "type": "text",
+          "id": "4b50jv9",
+          "content": "Más que botines, conocimiento del mercado."
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "h0ko071",
       "slug": "el-iconico-magista-obra-de-nike-regresa-en-og-volthyper-punch",
       "brand": "Nike",
@@ -390,7 +473,7 @@ window.BAG_DATA = {
       "imagenCarruselWidth": "",
       "imagenCarruselHeight": "",
       "coverVideo": "",
-      "featured": true,
+      "featured": false,
       "sizesUS": [],
       "sizesUK": [],
       "contentBlocks": [
@@ -463,7 +546,7 @@ window.BAG_DATA = {
       "imagenCarruselWidth": "",
       "imagenCarruselHeight": "",
       "coverVideo": "",
-      "featured": true,
+      "featured": false,
       "sizesUS": [],
       "sizesUK": [],
       "contentBlocks": [
@@ -628,7 +711,7 @@ window.BAG_DATA = {
       "imagenCarruselWidth": "",
       "imagenCarruselHeight": "",
       "coverVideo": "",
-      "featured": true,
+      "featured": false,
       "sizesUS": [],
       "sizesUK": [],
       "contentBlocks": [
@@ -703,7 +786,7 @@ window.BAG_DATA = {
       "imagenCarruselWidth": "",
       "imagenCarruselHeight": "",
       "coverVideo": "",
-      "featured": true,
+      "featured": false,
       "sizesUS": [],
       "sizesUK": [],
       "contentBlocks": [
@@ -771,7 +854,7 @@ window.BAG_DATA = {
       "imagenCarruselWidth": "",
       "imagenCarruselHeight": "",
       "coverVideo": "",
-      "featured": true,
+      "featured": false,
       "sizesUS": [],
       "sizesUK": [],
       "contentBlocks": [
@@ -871,7 +954,7 @@ window.BAG_DATA = {
       "imagenCarruselWidth": "",
       "imagenCarruselHeight": "",
       "coverVideo": "",
-      "featured": true,
+      "featured": false,
       "sizesUS": [],
       "sizesUK": [],
       "contentBlocks": [
