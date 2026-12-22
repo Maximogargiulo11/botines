@@ -55,6 +55,11 @@ function Navbar({ route, navigate, cartCount, onCartClick }) {
             className={`bag-nav__link ${route === '/' ? 'is-active' : ''}`}
             href="#"
             onClick={(e) => { e.preventDefault(); navigate('/'); }}
+          >MAMBACURIAL 3D</a>
+          <a
+            className={`bag-nav__link ${route === '/inicio' ? 'is-active' : ''}`}
+            href="#"
+            onClick={(e) => { e.preventDefault(); navigate('/inicio'); }}
           >INICIO</a>
           <a
             className={`bag-nav__link ${route.startsWith('/lanzamientos') ? 'is-active' : ''}`}
@@ -102,7 +107,8 @@ function Navbar({ route, navigate, cartCount, onCartClick }) {
       {/* Mobile menu */}
       {mobileOpen && (
         <div className="bag-nav__mobile">
-          <a href="#" onClick={(e) => { e.preventDefault(); setMobileOpen(false); navigate('/'); }}>INICIO</a>
+          <a href="#" onClick={(e) => { e.preventDefault(); setMobileOpen(false); navigate('/'); }}>MAMBACURIAL 3D</a>
+          <a href="#" onClick={(e) => { e.preventDefault(); setMobileOpen(false); navigate('/inicio'); }}>INICIO</a>
           <a href="#" onClick={(e) => { e.preventDefault(); setMobileOpen(false); navigate('/lanzamientos'); }}>LANZAMIENTOS</a>
           <div className="bag-nav__mobile-group">
             <div className="bag-nav__mobile-group-label">BOTINES</div>

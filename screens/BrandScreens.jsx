@@ -5,7 +5,7 @@ function BrandsScreen({ navigate }) {
     <main className="bag-brands-page">
       <header className="bag-brands-page__head">
         <nav className="bag-breadcrumb">
-          <a href="#" onClick={(e) => { e.preventDefault(); navigate('/'); }}>Inicio</a>
+          <a href="#" onClick={(e) => { e.preventDefault(); navigate('/inicio'); }}>Inicio</a>
           <span>›</span>
           <span className="is-current">Marcas</span>
         </nav>

@@ -256,7 +256,7 @@ function ArticleScreen({ slug, navigate }) {
 
       <div className="bag-article-head">
         <nav className="bag-breadcrumb">
-          <a href="#" onClick={(e) => { e.preventDefault(); navigate('/'); }}>Inicio</a>
+          <a href="#" onClick={(e) => { e.preventDefault(); navigate('/inicio'); }}>Inicio</a>
           <span>›</span>
           <a href="#" onClick={(e) => { e.preventDefault(); navigate('/lanzamientos'); }}>Lanzamientos</a>
           <span>›</span>

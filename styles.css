@@ -2041,3 +2041,9 @@
   .bag-home-cta { padding-left: var(--bag-gutter-mob); padding-right: var(--bag-gutter-mob); }
   .bag-home-cta .bag-btn { width: 100%; }
 }
+
+/* Pie en celular: con cuatro links el menú pasa a dos renglones */
+@media (max-width: 760px) {
+  .bag-footer__nav { flex-wrap: wrap; justify-content: center; }
+  .bag-footer__nav a { white-space: nowrap; }
+}

@@ -191,7 +191,7 @@ function CheckoutScreen({ cart, navigate }) {
   return (
     <main className="bag-checkout">
       <nav className="bag-breadcrumb bag-breadcrumb--page">
-        <a href="#" onClick={(e) => { e.preventDefault(); navigate('/'); }}>Inicio</a>
+        <a href="#" onClick={(e) => { e.preventDefault(); navigate('/inicio'); }}>Inicio</a>
         <span>›</span>
         <span className="is-current">Checkout</span>
       </nav>

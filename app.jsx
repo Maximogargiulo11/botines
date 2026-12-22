@@ -1,6 +1,6 @@
 /* global React, ReactDOM, BAG_DATA */
 /* global Navbar, Footer, CartDrawer, SubscribePopup */
-/* global HomeScreen, ArticleScreen, BrandsScreen, BrandScreen, ModelScreen, ProductScreen, PoliticaScreen, FaqScreen, CheckoutScreen */
+/* global Home3DScreen, HomeScreen, ArticleScreen, BrandsScreen, BrandScreen, ModelScreen, ProductScreen, PoliticaScreen, FaqScreen, CheckoutScreen */
 /* global useTweaks, TweaksPanel, TweakSection, TweakRadio, TweakColor */
 
 const { useState, useEffect, useMemo } = React;
@@ -120,7 +120,8 @@ function App() {
   /* Parse route */
   const parts = route.split('/').filter(Boolean);
   let screen;
-  if (parts.length === 0) screen = <HomeScreen variant="inicio" navigate={navigate} />;
+  if (parts.length === 0 || parts[0] === 'home-3d.html') screen = <Home3DScreen navigate={navigate} />;
+  else if (parts[0] === 'inicio') screen = <HomeScreen variant="inicio" navigate={navigate} />;
   else if (parts[0] === 'lanzamientos' && !parts[1]) screen = <HomeScreen variant="lanzamientos" navigate={navigate} />;
   else if (parts[0] === 'lanzamientos') screen = <ArticleScreen slug={parts[1]} navigate={navigate} />;
   else if (parts[0] === 'marcas' && !parts[1]) screen = <BrandsScreen navigate={navigate} />;
@@ -252,7 +253,7 @@ function PaymentResultScreen({ status, navigate, clearCart }) {
           {status !== 'exitoso' && (
             <a className="bag-btn bag-btn--ghost" href="https://ig.me/m/botinesaltagamacba" target="_blank" rel="noreferrer">Consultar por Instagram</a>
           )}
-          <button className="bag-btn bag-btn--primary" onClick={() => navigate('/')}>Volver al inicio</button>
+          <button className="bag-btn bag-btn--primary" onClick={() => navigate('/inicio')}>Volver al inicio</button>
         </div>
       </div>
     </main>
@@ -316,7 +317,7 @@ function SubscriptionResultScreen({ ok, navigate }) {
             : 'El link no es válido o ya expiró. Probá suscribirte de nuevo desde la página.'}
         </p>
         <div className="bag-payment-result__actions">
-          <button className="bag-btn bag-btn--primary" onClick={() => navigate('/')}>Volver al inicio</button>
+          <button className="bag-btn bag-btn--primary" onClick={() => navigate('/inicio')}>Volver al inicio</button>
         </div>
       </div>
     </main>

@@ -8,7 +8,7 @@ function PoliticaScreen({ navigate }) {
   return (
     <main className="bag-info-page">
       <nav className="bag-breadcrumb bag-breadcrumb--page">
-        <a href="#" onClick={(e) => { e.preventDefault(); navigate('/'); }}>Inicio</a>
+        <a href="#" onClick={(e) => { e.preventDefault(); navigate('/inicio'); }}>Inicio</a>
         <span>›</span>
         <span className="is-current">Política de cambios y devoluciones</span>
       </nav>
@@ -46,7 +46,7 @@ function FaqScreen({ navigate }) {
   return (
     <main className="bag-info-page">
       <nav className="bag-breadcrumb bag-breadcrumb--page">
-        <a href="#" onClick={(e) => { e.preventDefault(); navigate('/'); }}>Inicio</a>
+        <a href="#" onClick={(e) => { e.preventDefault(); navigate('/inicio'); }}>Inicio</a>
         <span>›</span>
         <span className="is-current">Preguntas frecuentes</span>
       </nav>

@@ -1,0 +1,99 @@
+/* Home 3D del Mambacurial: todo vive bajo .m3d para no tocar el resto del sitio */
+.m3d{
+  --negro:#0a0a0a; --blanco:#fff; --gris:#b9b4b9;
+  --verde:#8df04b; --rosa:#f0419a; --ciruela:#2a0724;
+  --nav:81px; --barra:0px; --lado:clamp(20px,5vw,80px);
+  --titulo:'Bebas Neue',Impact,'Arial Narrow',sans-serif;
+  --texto:'Inter','Helvetica Neue',Arial,sans-serif;
+}
+/* El navegador le da 8px de margen al body: acá se saca para que el color y el menú lleguen de borde a borde */
+body:has(.m3d){margin:0}
+.m3d{background:var(--negro);color:var(--blanco);font:16px/1.55 var(--texto)}
+.m3d *{min-width:0}
+.m3d h1,.m3d h2,.m3d h3{font-family:var(--titulo);font-weight:400;line-height:.9;letter-spacing:.005em;text-transform:uppercase;text-wrap:balance;color:inherit}
+.m3d p{color:inherit;line-height:1.55}
+.m3d a:hover{opacity:1}
+.m3d img{display:block;max-width:100%;height:auto}
+.m3d :focus-visible{outline:2px solid var(--verde);outline-offset:4px}
+
+.m3d .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--verde);color:var(--negro);font-weight:600;font-size:15px;text-decoration:none;transition:background .2s}
+.m3d .btn:hover{background:var(--blanco)}
+
+/* ---------- Historia ---------- */
+.m3d #m3d-historia{position:relative;height:700svh}
+.m3d #m3d-escena{position:sticky;top:var(--nav);height:calc(100svh - var(--nav) - var(--barra));overflow:hidden;background:var(--negro)}
+.m3d #m3d-botin{position:absolute;left:0;top:0;width:1000px;aspect-ratio:1288/708;transform-origin:0 0;will-change:transform;pointer-events:none}
+.m3d #m3d-botin>*{position:absolute;inset:0;width:100%;height:100%}
+.m3d .paso{position:absolute;inset:0;padding:clamp(18px,4vh,48px) var(--lado)}
+.m3d .paso h2{font-size:clamp(54px,min(7.6vw,15vh),132px)}
+.m3d .paso p{color:var(--gris);font-size:clamp(15px,1.25vw,18px);max-width:40ch;text-wrap:pretty}
+.m3d:not(.static) .paso:not(#m3d-p1){visibility:hidden}
+
+.m3d #m3d-p1{display:flex;flex-direction:column}
+.m3d #m3d-p1 h1{font-size:min(20.4vw,46vh);line-height:.8;color:var(--verde);white-space:nowrap;margin:0 -.02em;align-self:center;padding-top:.04em}
+.m3d #m3d-p1 .pie{margin-top:auto;display:flex;justify-content:space-between;align-items:end;gap:24px}
+.m3d #m3d-p1 .pie p{color:var(--blanco)}
+.m3d .baja{display:flex;align-items:center;gap:12px;font-size:14px;white-space:nowrap}
+.m3d .baja i{width:1px;height:40px;background:var(--verde);transform-origin:top;animation:baja 1.8s ease-in-out infinite}
+@keyframes baja{0%{transform:scaleY(0)}60%,100%{transform:scaleY(1);opacity:0}}
+
+.m3d #m3d-p2,.m3d #m3d-p3,.m3d #m3d-p5{display:flex;flex-direction:column;justify-content:center;gap:clamp(16px,2.4vh,28px)}
+.m3d #m3d-p2{padding-right:52%}
+.m3d #m3d-p3{padding-left:66%}
+.m3d #m3d-p5{padding-left:62%}
+.m3d #m3d-p3 h2,.m3d #m3d-p5 h2{font-size:clamp(48px,min(5.8vw,13vh),104px)}
+.m3d #m3d-p4{display:flex;align-items:end;justify-content:space-between;gap:40px}
+.m3d #m3d-p4 p{padding-bottom:6px}
+.m3d #m3d-p5 .modelo{color:var(--blanco)}
+.m3d #m3d-p5 .precio{font:400 clamp(44px,4.4vw,72px)/1 var(--titulo);color:var(--verde)}
+.m3d #m3d-p5 .btn{align-self:start}
+
+.m3d #m3d-avance{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--verde);transform:scaleX(0);transform-origin:0 0}
+
+/* ---------- Después de la historia ---------- */
+.m3d #m3d-versiones{scroll-margin-top:var(--nav);background:var(--rosa);color:var(--negro);padding:clamp(56px,9vw,130px) var(--lado)}
+.m3d #m3d-versiones h2{font-size:clamp(56px,9.4vw,168px);max-width:9em}
+.m3d .par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,48px);margin-top:clamp(32px,5vw,72px)}
+.m3d .par a{display:grid;gap:14px;text-decoration:none;align-content:start}
+.m3d .par .foto{overflow:hidden;background:#e6e6e6}
+.m3d .par img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.m3d .par a:hover img{transform:scale(1.04)}
+.m3d .par h3{font-size:clamp(34px,4vw,64px)}
+.m3d .par p{max-width:44ch;font-weight:500}
+.m3d .par .fila{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 20px;border-top:2px solid var(--negro);padding-top:12px}
+.m3d .par .fila b{font:400 32px/1 var(--titulo)}
+.m3d .par .fila span{font-weight:600;text-decoration:underline;text-underline-offset:4px}
+
+.m3d #m3d-fotos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.m3d #m3d-fotos img{width:100%;aspect-ratio:3/4;object-fit:cover}
+
+.m3d #m3d-nota{background:var(--ciruela);padding:clamp(56px,8vw,120px) var(--lado);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px clamp(32px,6vw,100px);align-items:end}
+.m3d #m3d-nota h2{font-size:clamp(48px,6.6vw,116px)}
+.m3d #m3d-nota p{font-size:18px;max-width:48ch;margin-bottom:28px}
+
+/* ---------- Celular ---------- */
+@media(max-width:860px){
+  .m3d #m3d-historia{height:800svh}
+  .m3d #m3d-p1 h1{font-size:20.6vw}
+  .m3d #m3d-p1 .pie{flex-direction:column;align-items:start;gap:14px}
+  .m3d #m3d-p2,.m3d #m3d-p3,.m3d #m3d-p4,.m3d #m3d-p5{padding:22px var(--lado) 34px;flex-direction:column;align-items:stretch;justify-content:space-between;gap:12px}
+  .m3d .paso h2,.m3d #m3d-p3 h2,.m3d #m3d-p5 h2{font-size:min(17.5vw,12svh)}
+  .m3d #m3d-p5 .compra{gap:10px}
+  .m3d #m3d-p5 .btn{align-self:stretch}
+  .m3d .par,.m3d #m3d-nota{grid-template-columns:minmax(0,1fr)}
+  .m3d #m3d-fotos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .m3d #m3d-fotos img:first-child{grid-column:1/-1;aspect-ratio:1}
+}
+.m3d .compra{display:grid;gap:14px;justify-items:start}
+
+/* ---------- Versión quieta: movimiento reducido ---------- */
+.m3d.static #m3d-historia{height:auto}
+.m3d.static #m3d-escena{position:static;height:auto;overflow:visible}
+.m3d.static #m3d-botin,.m3d.static #m3d-avance,.m3d.static .baja{display:none}
+.m3d.static .paso:is(#m3d-p1,#m3d-p2,#m3d-p3,#m3d-p4,#m3d-p5){position:static;display:flex;flex-direction:column;align-items:start;justify-content:start;gap:20px;padding:40px var(--lado)}
+.m3d.static .paso img{order:-1;height:auto;width:min(100%,900px);margin:0 auto}
+.m3d.static #m3d-p1 img{order:0}
+@media(prefers-reduced-motion:reduce){.m3d *{animation:none!important;transition:none!important}}
+
+/* El pie va pegado a la última franja de color */
+.m3d + .bag-footer{margin-top:0}

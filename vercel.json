@@ -1,5 +1,8 @@
 {
   "ignoreCommand": "git diff HEAD^ HEAD --name-only | grep -qvE '^(assets/|orders\\.json)' && exit 1 || exit 0",
+  "redirects": [
+    { "source": "/home-3d.html", "destination": "/", "permanent": false }
+  ],
   "rewrites": [
     { "source": "/marcas/:brand/:model/:id", "destination": "/api/page" },
     { "source": "/lanzamientos/:slug", "destination": "/api/page" },
