@@ -8,7 +8,7 @@
 <meta name="description" content="Girá el Nike Mercurial Superfly 11 Mambacurial con el scroll. Disponible en Botines Alta Gama, Córdoba.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=2">
 <link rel="preload" as="image" href="hero3d/mambacurial/d/000.webp" media="(min-width:861px)">
-<link rel="preload" as="image" href="hero3d/mambacurial/m/000.webp" media="(max-width:860px)">
+<link rel="preload" as="image" href="hero3d/mambacurial/m2/000.webp" media="(max-width:860px)">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
 <style>
 @font-face{font-family:'Bebas Neue';src:url(hero3d/mambacurial/BebasNeue-Regular.ttf) format('truetype');font-display:block}
@@ -42,7 +42,7 @@ nav div a:hover{color:var(--verde)}
 /* ---------- Historia ---------- */
 #historia{position:relative;height:700svh}
 #escena{position:sticky;top:var(--nav);height:calc(100svh - var(--nav));overflow:hidden;background:var(--negro)}
-#botin{position:absolute;left:0;top:0;width:1000px;aspect-ratio:1288/708;transform-origin:0 0;will-change:transform;mix-blend-mode:lighten;pointer-events:none}
+#botin{position:absolute;left:0;top:0;width:1000px;aspect-ratio:1288/708;transform-origin:0 0;will-change:transform;pointer-events:none}
 #botin>*{position:absolute;inset:0;width:100%;height:100%}
 .paso{position:absolute;inset:0;padding:clamp(18px,4vh,48px) var(--lado)}
 .paso h2{font-size:clamp(54px,min(7.6vw,15vh),132px)}
@@ -98,7 +98,7 @@ footer a{padding:12px 0;display:inline-block}
 @media(max-width:860px){
   :root{--nav:60px}
   nav img{height:32px}
-  #historia{height:600svh}
+  #historia{height:800svh}
   #p1 h1{font-size:20.6vw}
   #p1 .pie{flex-direction:column;align-items:start;gap:14px}
   #p2,#p3,#p4,#p5{padding:22px var(--lado) 34px;flex-direction:column;align-items:stretch;justify-content:space-between;gap:12px}
@@ -133,7 +133,7 @@ footer a{padding:12px 0;display:inline-block}
 <section id="historia" aria-label="El Mambacurial en 360 grados">
   <div id="escena">
     <div id="botin" aria-hidden="true">
-      <picture><source media="(max-width:860px)" srcset="hero3d/mambacurial/m/000.webp"><img id="poster" src="hero3d/mambacurial/d/000.webp" alt="" fetchpriority="high" style="width:100%;height:100%"></picture>
+      <picture><source media="(max-width:860px)" srcset="hero3d/mambacurial/m2/000.webp"><img id="poster" src="hero3d/mambacurial/d/000.webp" alt="" fetchpriority="high" style="width:100%;height:100%"></picture>
       <canvas id="lienzo"></canvas>
     </div>
 
@@ -226,14 +226,27 @@ footer a{padding:12px 0;display:inline-block}
     (navigator.connection && navigator.connection.saveData) || !('createImageBitmap' in window);
 
   /* El video tiene 30 cuadros por segundo. Usamos del 0 al 256 (la vuelta completa y la suela):
-     1 de cada 2 en escritorio y 1 de cada 4 en celular. */
-  const paso = celu.matches ? 4 : 2;
-  const carpeta = BASE + (celu.matches ? 'm/' : 'd/');
+     1 de cada 2 en escritorio y todos en celular, donde son más chicos y el dedo mueve el giro de a poco. */
+  const paso = celu.matches ? 1 : 2;
+  const carpeta = BASE + (celu.matches ? 'm2/' : 'd/');
   const TOTAL = 256 / paso + 1;
   const url = i => carpeta + String(i).padStart(3, '0') + '.webp';
 
-  /* [avance del scroll, cuadro del video] */
-  const GIRO = [[0, 0], [.05, 0], [.23, 60], [.31, 60], [.47, 106], [.56, 106], [.76, 256], [.84, 256], [.94, 206], [1, 206]];
+  /* [avance del scroll, cuadro del video]. Nunca se frena del todo: mientras se lee cada texto sigue girando despacio. */
+  const GIRO = [[0, 0], [.05, 3], [.23, 55], [.31, 66], [.47, 101], [.56, 112], [.76, 250], [.81, 256], [.84, 256], [.94, 209], [1, 203]];
+  /* Curva suave que pasa por todos los puntos sin pasarse (cúbica monótona) */
+  const PEND = (() => {
+    const n = GIRO.length, d = [], m = [];
+    for (let i = 0; i < n - 1; i++) d[i] = (GIRO[i + 1][1] - GIRO[i][1]) / (GIRO[i + 1][0] - GIRO[i][0]);
+    m[0] = d[0]; m[n - 1] = d[n - 2];
+    for (let i = 1; i < n - 1; i++) m[i] = d[i - 1] * d[i] <= 0 ? 0 : 2 * d[i - 1] * d[i] / (d[i - 1] + d[i]);
+    return m;
+  })();
+  function giro(s) {
+    let i = 0; while (i < GIRO.length - 2 && s > GIRO[i + 1][0]) i++;
+    const [a, ya] = GIRO[i], [b, yb] = GIRO[i + 1], h = b - a, t = clamp((s - a) / h, 0, 1), t2 = t * t, t3 = t2 * t;
+    return (2 * t3 - 3 * t2 + 1) * ya + (t3 - 2 * t2 + t) * h * PEND[i] + (3 * t2 - 2 * t3) * yb + (t3 - t2) * h * PEND[i + 1];
+  }
   /* [entra desde, visible desde, sale desde, oculto desde] */
   const TEXTOS = { p1: [-2, -1, .05, .11], p2: [.17, .23, .31, .36], p3: [.42, .48, .56, .60], p4: [.70, .76, .84, .88], p5: [.90, .96, 2, 3] };
 
@@ -251,9 +264,9 @@ footer a{padding:12px 0;display:inline-block}
   function animada() {
     raiz.classList.remove('static');
     const historia = $('historia'), escena = $('escena'), botin = $('botin'), lienzo = $('lienzo'), poster = $('poster'), avance = $('avance');
-    const ctx = lienzo.getContext('2d');
-    lienzo.width = celu.matches ? 900 : 1288;
-    lienzo.height = celu.matches ? 494 : 708;
+    const ctx = lienzo.getContext('2d', { alpha: false });
+    lienzo.width = celu.matches ? 800 : 1288;
+    lienzo.height = celu.matches ? 440 : 708;
 
     /* ----- Carga: primero cuadros salteados, para que el scroll responda enseguida ----- */
     const blobs = new Array(TOTAL), mapas = new Map(), pidiendo = new Set();
@@ -268,43 +281,64 @@ footer a{padding:12px 0;display:inline-block}
           /* El hosting devuelve la portada, con estado 200, si falta un archivo */
           if (!r.ok || !(r.headers.get('content-type') || '').startsWith('image/')) throw 0;
           blobs[i] = await r.blob();
-          despertar();
+          pedir();
         } catch {
           if (++fallas > TOTAL / 5) { muerto = true; quieta(); }
         }
       }
     }
-    for (let n = 0; n < 6; n++) bajar();
+    for (let n = 0; n < 10; n++) bajar();
 
-    function decodificar(i) {
-      if (i < 0 || i >= TOTAL || !blobs[i] || mapas.has(i) || pidiendo.has(i)) return;
-      pidiendo.add(i);
-      createImageBitmap(blobs[i]).then(b => { mapas.set(i, b); limpiar(); despertar(); }, () => {}).finally(() => pidiendo.delete(i));
-    }
+    /* Siempre quedan listos unos cuadros salteados y, alrededor de la posición actual, todos.
+       Así un deslizamiento rápido tiene qué mostrar sin decodificar de más. */
+    const FIJO = celu.matches ? 8 : 6, VENTANA = 14, ATRAS = 5, JUNTOS = 4;
     let objetivo = 0;
-    function limpiar() {
-      while (mapas.size > 26) {
-        let peor = -1, lejos = -1;
-        for (const k of mapas.keys()) { const d = Math.abs(k - objetivo); if (d > lejos) { lejos = d; peor = k; } }
-        mapas.get(peor).close(); mapas.delete(peor);
+    const hacen = i => i >= 0 && i < TOTAL && blobs[i] && !mapas.has(i) && !pidiendo.has(i);
+    function pedir() {
+      while (pidiendo.size < JUNTOS) {
+        let i = -1;
+        if (hacen(objetivo)) i = objetivo;
+        for (let d = 1; i < 0 && d <= VENTANA; d++) {
+          if (hacen(objetivo + d * dir)) i = objetivo + d * dir;
+          else if (d <= ATRAS && hacen(objetivo - d * dir)) i = objetivo - d * dir;
+        }
+        for (let k = 0; i < 0 && k < TOTAL; k += FIJO) if (hacen(k)) i = k;
+        if (i < 0) return;
+        const n = i;
+        pidiendo.add(n);
+        createImageBitmap(blobs[n]).then(b => { mapas.set(n, b); }, () => { blobs[n] = null; })
+          .finally(() => { pidiendo.delete(n); limpiar(); despertar(); pedir(); });
       }
     }
-    const cerca = (i, hay) => { for (let d = 0; d < TOTAL; d++) { if (hay(i - d)) return i - d; if (hay(i + d)) return i + d; } return -1; };
+    function limpiar() {
+      for (const [k, b] of mapas) {
+        if (k % FIJO === 0 || k === dibujado || Math.abs(k - objetivo) <= VENTANA + 4) continue;
+        b.close(); mapas.delete(k);
+      }
+    }
+    /* Elige el cuadro listo más cercano al objetivo, pero solo entre el que se ve y el objetivo:
+       si alguno falta, el botín espera un instante en vez de ir y volver. */
+    function elegir(i) {
+      if (dibujado < 0) { for (let d = 0; d < TOTAL; d++) { if (mapas.has(i - d)) return i - d; if (mapas.has(i + d)) return i + d; } return -1; }
+      const v = Math.sign(dibujado - i);
+      for (let k = i; k !== dibujado; k += v) if (mapas.has(k)) return k;
+      return dibujado;
+    }
     function dibujar(i) {
       objetivo = i;
-      decodificar(cerca(i, k => blobs[k]));
-      for (let d = 1; d <= 8; d++) decodificar(i + d * dir);
-      for (let d = 1; d <= 3; d++) decodificar(i - d * dir);
-      const k = cerca(i, k => mapas.has(k));
+      pedir();
+      const k = elegir(i);
       if (k < 0 || k === dibujado) return;
       ctx.drawImage(mapas.get(k), 0, 0, lienzo.width, lienzo.height);
-      dibujado = k; poster.style.visibility = 'hidden';
+      if (dibujado < 0) poster.style.visibility = 'hidden';
+      dibujado = k;
     }
 
     /* ----- Dónde está el botín en cada momento: centro x, centro y, ancho ----- */
-    let W, H, LUGAR;
+    let W, H, LUGAR, inicio, largo;
     function medir() {
       W = escena.clientWidth; H = escena.clientHeight;
+      inicio = historia.offsetTop - parseFloat(getComputedStyle(escena).top); largo = historia.offsetHeight - H;
       const c = celu.matches, m = (a, b) => Math.min(a * W, b * H);
       const A = c ? [.5, .5, m(1.04, 1.1)] : [.5, .62, m(.84, 1.12)];
       const B = c ? [.5, .52, m(1.9, .95)] : [.72, .5, m(1.05, 1.62)];
@@ -319,11 +353,11 @@ footer a{padding:12px 0;display:inline-block}
       return mezcla(va, vb, seg(s, a, b));
     }
 
+    const SUAVIDAD = celu.matches ? .14 : .1; /* segundos que tarda en alcanzar al dedo */
     let s = 0, ultimo = 0, corriendo = false;
-    const leer = () => clamp((escena.offsetTop) / (historia.offsetHeight - H), 0, 1);
+    const leer = () => clamp((scrollY - inicio) / largo, 0, 1);
     function pintar() {
-      const f = entre(GIRO, s, (a, b, t) => a + (b - a) * t);
-      dibujar(Math.round(f / paso));
+      dibujar(Math.round(giro(s) / paso));
       const [x, y, w] = entre(LUGAR, s, (a, b, t) => a.map((v, i) => v + (b[i] - v) * suave(t)));
       botin.style.transform = `translate(${x * W - w / 2}px,${y * H - w * 708 / 1288 / 2}px) scale(${w / 1000})`;
       for (const id in TEXTOS) {
@@ -335,8 +369,8 @@ footer a{padding:12px 0;display:inline-block}
     }
     function cuadro(t) {
       const meta = leer(), dt = Math.min(.05, (t - ultimo) / 1000 || .016); ultimo = t;
-      if (Math.abs(meta - s) > .0002) dir = (entre(GIRO, meta, (a, b, k) => a + (b - a) * k) >= entre(GIRO, s, (a, b, k) => a + (b - a) * k)) ? 1 : -1;
-      s += (meta - s) * (1 - Math.exp(-dt / .09));
+      if (Math.abs(meta - s) > .0002) dir = giro(s + Math.sign(meta - s) * .004) >= giro(s) ? 1 : -1;
+      s += (meta - s) * (1 - Math.exp(-dt / SUAVIDAD));
       const llego = Math.abs(meta - s) < .0002; if (llego) s = meta;
       pintar();
       if (llego || muerto) corriendo = false; else requestAnimationFrame(cuadro);
