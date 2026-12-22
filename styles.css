@@ -2033,3 +2033,11 @@
   .bag-ig-fab:hover { width: 190px; background: #000000; }
   .bag-ig-fab:hover .bag-ig-fab__label { opacity: 1; max-width: 140px; padding-right: 20px; }
 }
+
+/* Inicio: botones debajo del carrusel (Mambacurial 3D + ver todo) */
+.bag-home-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.bag-home-cta .bag-btn { text-decoration: none; }
+@media (max-width: 560px) {
+  .bag-home-cta { padding-left: var(--bag-gutter-mob); padding-right: var(--bag-gutter-mob); }
+  .bag-home-cta .bag-btn { width: 100%; }
+}
