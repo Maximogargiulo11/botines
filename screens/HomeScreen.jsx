@@ -170,10 +170,10 @@ function HomeScreen({ navigate, variant = 'lanzamientos' }) {
       </div>
       )}
 
-      {/* Inicio: CTA a la página 3D del Mambacurial (HTML aparte) y al feed de lanzamientos */}
+      {/* Inicio: CTA a la pantalla 3D del Mambacurial y al feed de lanzamientos */}
       {isInicio && (
         <div className="bag-catalog-preview__cta bag-home-cta">
-          <a className="bag-btn bag-btn--primary" href="/home-3d.html">
+          <a className="bag-btn bag-btn--primary" href="/" onClick={(e) => { e.preventDefault(); navigate('/'); }}>
             VER EL MAMBACURIAL EN 3D
           </a>
           <button className="bag-btn bag-btn--ghost" onClick={() => navigate('/lanzamientos')}>

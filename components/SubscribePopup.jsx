@@ -22,11 +22,13 @@ function SubscribePopup({ route }) {
 
     let shown = false;
     const show = () => { if (!shown) { shown = true; setVisible(true); } };
-    const timer = setTimeout(show, 8000);
-    const onScroll = () => { if (window.scrollY > 400) show(); };
+    /* En la home 3D el popup taparía el giro: aparece recién al terminarlo */
+    const giro = route === '/' ? document.getElementById('m3d-historia') : null;
+    const timer = giro ? null : setTimeout(show, 8000);
+    const onScroll = () => { if (window.scrollY > (giro ? giro.offsetHeight : 400)) show(); };
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => { clearTimeout(timer); window.removeEventListener('scroll', onScroll); };
-  }, [onCheckout]);
+  }, [onCheckout, route === '/']);
 
   const close = () => {
     setVisible(false);
