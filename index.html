@@ -51,13 +51,13 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,700;1,800&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap">
   <link rel="stylesheet" href="colors_and_type.css?v=2">
   <link rel="stylesheet" href="styles.css?v=16">
-  <link rel="stylesheet" href="home3d.css?v=1">
+  <link rel="stylesheet" href="home3d.css?v=3">
   <script>
     /* La primera imagen del giro 3D se pide antes de que arranque React, solo en la portada */
     if (location.pathname === '/') {
       var l = document.createElement('link');
       l.rel = 'preload'; l.as = 'image';
-      l.href = 'hero3d/mambacurial/' + (matchMedia('(max-width:860px)').matches ? 'm2' : 'd') + '/000.webp';
+      l.href = 'hero3d/mambacurial-3/' + (matchMedia('(max-width:860px)').matches ? 'm' : 'd') + '/000.webp';
       document.head.appendChild(l);
     }
   </script>
@@ -102,8 +102,8 @@
   <script type="text/babel" src="components/SubscribePopup.jsx?v=3"></script>
 
   <!-- Screens -->
-  <script src="components/giro3d.js?v=1"></script>
-  <script type="text/babel" src="screens/Home3DScreen.jsx?v=1"></script>
+  <script src="components/giro3d.js?v=3"></script>
+  <script type="text/babel" src="screens/Home3DScreen.jsx?v=4"></script>
   <script type="text/babel" src="screens/HomeScreen.jsx?v=23"></script>
   <script type="text/babel" src="screens/ArticleScreen.jsx?v=18"></script>
   <script type="text/babel" src="screens/BrandScreens.jsx?v=6"></script>

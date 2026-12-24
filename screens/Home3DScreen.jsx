@@ -24,7 +24,7 @@ function Home3DScreen({ navigate }) {
       <section id="m3d-historia" aria-label="El Mambacurial en 360 grados">
         <div id="m3d-escena">
           <div id="m3d-botin" aria-hidden="true">
-            <picture><source media="(max-width:860px)" srcSet="hero3d/mambacurial/m2/000.webp" /><img id="m3d-poster" src="hero3d/mambacurial/d/000.webp" alt="" style={{ width: '100%', height: '100%' }} /></picture>
+            <picture><source media="(max-width:860px)" srcSet="hero3d/mambacurial-3/m/000.webp" /><img id="m3d-poster" src="hero3d/mambacurial-3/d/000.webp" alt="" style={{ width: '100%', height: '100%' }} /></picture>
             <canvas id="m3d-lienzo" />
           </div>
 
@@ -37,7 +37,7 @@ function Home3DScreen({ navigate }) {
           </div>
 
           <div className="paso" id="m3d-p2" data-cuadro="60">
-            <h2>Del parquet al césped</h2>
+            <h2>Del basket al césped</h2>
             <p>En 2013, Nike llevó los colores del Mercurial Vapor IX a las Kobe 8. Trece años después, el diseño vuelve al fútbol.</p>
           </div>
 
@@ -46,12 +46,17 @@ function Home3DScreen({ navigate }) {
             <p>Kobe en el lateral interno, sobre un rosa inspirado en el “Fireberry” original.</p>
           </div>
 
-          <div className="paso" id="m3d-p4" data-cuadro="256">
+          <div className="paso" id="m3d-p4" data-cuadro="246">
             <h2>Dalo vuelta</h2>
             <p>Placa de suela brillante con tapones FG, para césped natural firme.</p>
           </div>
 
-          <div className="paso" id="m3d-p5" data-cuadro="206">
+          <div className="paso" id="m3d-p6" data-cuadro="324">
+            <h2>Kobe, también adentro</h2>
+            <p>Su logo en verde, en la lengüeta y en la plantilla.</p>
+          </div>
+
+          <div className="paso" id="m3d-p5" data-cuadro="286">
             <h2>Llevalo a la cancha</h2>
             <div className="compra">
               <p className="modelo">Nike Mercurial Superfly 11 Elite FG SE ‘Mambacurial’</p>

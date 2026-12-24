@@ -2,7 +2,7 @@
    iniciarGiro3D(raiz) arranca sobre el markup de Home3DScreen y devuelve la función que lo apaga. */
 window.iniciarGiro3D = function (raiz) {
   const $ = id => raiz.querySelector('#m3d-' + id);
-  const BASE = 'hero3d/mambacurial/';
+  const BASE = 'hero3d/mambacurial-3/';
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
   const seg = (v, a, b) => clamp((v - a) / (b - a), 0, 1);
   const suave = t => t * t * (3 - 2 * t);
@@ -11,15 +11,15 @@ window.iniciarGiro3D = function (raiz) {
   const quieto = matchMedia('(prefers-reduced-motion:reduce)').matches ||
     (navigator.connection && navigator.connection.saveData) || !('createImageBitmap' in window);
 
-  /* El video tiene 30 cuadros por segundo. Usamos del 0 al 256 (la vuelta completa y la suela):
-     1 de cada 2 en escritorio y todos en celular, donde son más chicos y el dedo mueve el giro de a poco. */
+  /* Son 325 cuadros del video (30 por segundo), sin la parte en que la suela queda quieta: 0-245 y 272-350.
+     Se usa 1 de cada 2 en escritorio y todos en celular, donde son más chicos y el dedo mueve el giro de a poco. */
   const paso = celu.matches ? 1 : 2;
-  const carpeta = BASE + (celu.matches ? 'm2/' : 'd/');
-  const TOTAL = 256 / paso + 1;
+  const carpeta = BASE + (celu.matches ? 'm/' : 'd/');
+  const TOTAL = 324 / paso + 1;
   const url = i => carpeta + String(i).padStart(3, '0') + '.webp';
 
-  /* [avance del scroll, cuadro del video]. Nunca se frena del todo: mientras se lee cada texto sigue girando despacio. */
-  const GIRO = [[0, 0], [.05, 3], [.23, 55], [.31, 66], [.47, 101], [.56, 112], [.76, 250], [.81, 256], [.84, 256], [.94, 209], [1, 203]];
+  /* [avance del scroll, número de cuadro]. Nunca se frena del todo: mientras se lee cada texto sigue girando despacio. */
+  const GIRO = [[0, 0], [.04, 3], [.18, 55], [.25, 65], [.39, 101], [.46, 112], [.63, 240], [.70, 248], [.81, 318], [.86, 324], [.88, 324], [.96, 290], [1, 286]];
   /* Curva suave que pasa por todos los puntos sin pasarse (cúbica monótona) */
   const PEND = (() => {
     const n = GIRO.length, d = [], m = [];
@@ -34,7 +34,7 @@ window.iniciarGiro3D = function (raiz) {
     return (2 * t3 - 3 * t2 + 1) * ya + (t3 - 2 * t2 + t) * h * PEND[i] + (3 * t2 - 2 * t3) * yb + (t3 - t2) * h * PEND[i + 1];
   }
   /* [entra desde, visible desde, sale desde, oculto desde] */
-  const TEXTOS = { p1: [-2, -1, .05, .11], p2: [.17, .23, .31, .36], p3: [.42, .48, .56, .60], p4: [.70, .76, .84, .88], p5: [.90, .96, 2, 3] };
+  const TEXTOS = { p1: [-2, -1, .04, .09], p2: [.14, .18, .25, .29], p3: [.35, .40, .46, .50], p4: [.58, .63, .70, .73], p6: [.76, .81, .88, .91], p5: [.93, .97, 2, 3] };
 
   /* La barra del sitio cambia de alto según la pantalla: la escena ocupa justo lo que queda */
   function alturas() {
@@ -49,7 +49,7 @@ window.iniciarGiro3D = function (raiz) {
       p.style.cssText = '';
       if (p.querySelector('img')) continue;
       const im = new Image();
-      im.src = url(p.dataset.cuadro / paso | 0); im.alt = ''; im.width = 1288; im.height = 708;
+      im.src = url(p.dataset.cuadro / paso | 0); im.alt = ''; im.width = 1336; im.height = 772;
       p.append(im);
     }
   }
@@ -59,8 +59,8 @@ window.iniciarGiro3D = function (raiz) {
     const corte = new AbortController();
     const historia = $('historia'), escena = $('escena'), botin = $('botin'), lienzo = $('lienzo'), poster = $('poster'), avance = $('avance');
     const ctx = lienzo.getContext('2d', { alpha: false });
-    lienzo.width = celu.matches ? 800 : 1288;
-    lienzo.height = celu.matches ? 440 : 708;
+    lienzo.width = celu.matches ? 800 : 1336;
+    lienzo.height = celu.matches ? 462 : 772;
 
     /* ----- Carga: primero cuadros salteados, para que el scroll responda enseguida ----- */
     const blobs = new Array(TOTAL), mapas = new Map(), pidiendo = new Set();
@@ -135,12 +135,13 @@ window.iniciarGiro3D = function (raiz) {
       alturas(); W = escena.clientWidth; H = escena.clientHeight;
       inicio = historia.offsetTop - parseFloat(getComputedStyle(escena).top); largo = historia.offsetHeight - H;
       const c = celu.matches, m = (a, b) => Math.min(a * W, b * H);
-      const A = c ? [.5, .5, m(1.04, 1.1)] : [.5, .62, m(.84, 1.12)];
-      const B = c ? [.5, .52, m(1.9, .95)] : [.72, .5, m(1.05, 1.62)];
+      const A = c ? [.5, .5, m(1.04, 1.1)] : [.5, .645, m(.84, 1.06)];
+      const B = c ? [.5, .55, m(1.9, .86)] : [.72, .5, m(1.05, 1.62)];
       const C = c ? [.5, .52, m(1.04, 1)] : [.34, .5, m(.62, 1.3)];
       const D = c ? [.5, .48, m(1.06, 1)] : [.5, .38, m(.92, 1.5)];
-      const E = c ? [.5, .44, m(1.02, .72)] : [.32, .5, m(.6, 1.3)];
-      LUGAR = [[0, A], [c ? .14 : .05, A], [.23, B], [.31, B], [.47, C], [.56, C], [.74, D], [.84, D], [.94, E], [1, E]];
+      const F = c ? [.5, .52, m(1.04, 1)] : [.5, .42, m(.84, 1.4)];
+      const E = c ? [.5, .415, m(1.02, .54)] : [.32, .5, m(.6, 1.3)];
+      LUGAR = [[0, A], [c ? .11 : .04, A], [.18, B], [.25, B], [.39, C], [.46, C], [.61, D], [.71, D], [.81, F], [.88, F], [.96, E], [1, E]];
     }
     function entre(tabla, s, mezcla) {
       let i = 1; while (i < tabla.length - 1 && s > tabla[i][0]) i++;
@@ -154,7 +155,7 @@ window.iniciarGiro3D = function (raiz) {
     function pintar() {
       dibujar(Math.round(giro(s) / paso));
       const [x, y, w] = entre(LUGAR, s, (a, b, t) => a.map((v, i) => v + (b[i] - v) * suave(t)));
-      botin.style.transform = `translate(${x * W - w / 2}px,${y * H - w * 708 / 1288 / 2}px) scale(${w / 1000})`;
+      botin.style.transform = `translate(${x * W - w / 2}px,${y * H - w * 772 / 1336 / 2}px) scale(${w / 1000})`;
       for (const id in TEXTOS) {
         const [a, b, c, d] = TEXTOS[id], en = suave(seg(s, a, b)), sa = suave(seg(s, c, d)), o = en * (1 - sa), e = $(id).style;
         e.opacity = o; e.visibility = o > .01 ? 'visible' : 'hidden';
