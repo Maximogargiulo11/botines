@@ -37,7 +37,7 @@ function Home3DScreen({ navigate }) {
           </div>
 
           <div className="paso" id="m3d-p2" data-cuadro="60">
-            <h2>Del parquet al césped</h2>
+            <h2>Del basket al césped</h2>
             <p>En 2013, Nike llevó los colores del Mercurial Vapor IX a las Kobe 8. Trece años después, el diseño vuelve al fútbol.</p>
           </div>
 
