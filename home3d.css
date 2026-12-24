@@ -20,9 +20,9 @@ body:has(.m3d){margin:0}
 .m3d .btn:hover{background:var(--blanco)}
 
 /* ---------- Historia ---------- */
-.m3d #m3d-historia{position:relative;height:700svh}
+.m3d #m3d-historia{position:relative;height:820svh}
 .m3d #m3d-escena{position:sticky;top:var(--nav);height:calc(100svh - var(--nav) - var(--barra));overflow:hidden;background:var(--negro)}
-.m3d #m3d-botin{position:absolute;left:0;top:0;width:1000px;aspect-ratio:1288/708;transform-origin:0 0;will-change:transform;pointer-events:none}
+.m3d #m3d-botin{position:absolute;left:0;top:0;width:1000px;aspect-ratio:1336/772;transform-origin:0 0;will-change:transform;pointer-events:none}
 .m3d #m3d-botin>*{position:absolute;inset:0;width:100%;height:100%}
 .m3d .paso{position:absolute;inset:0;padding:clamp(18px,4vh,48px) var(--lado)}
 .m3d .paso h2{font-size:clamp(54px,min(7.6vw,15vh),132px)}
@@ -42,8 +42,8 @@ body:has(.m3d){margin:0}
 .m3d #m3d-p3{padding-left:66%}
 .m3d #m3d-p5{padding-left:62%}
 .m3d #m3d-p3 h2,.m3d #m3d-p5 h2{font-size:clamp(48px,min(5.8vw,13vh),104px)}
-.m3d #m3d-p4{display:flex;align-items:end;justify-content:space-between;gap:40px}
-.m3d #m3d-p4 p{padding-bottom:6px}
+.m3d #m3d-p4,.m3d #m3d-p6{display:flex;align-items:end;justify-content:space-between;gap:40px}
+.m3d #m3d-p4 p,.m3d #m3d-p6 p{padding-bottom:6px}
 .m3d #m3d-p5 .modelo{color:var(--blanco)}
 .m3d #m3d-p5 .precio{font:400 clamp(44px,4.4vw,72px)/1 var(--titulo);color:var(--verde)}
 .m3d #m3d-p5 .btn{align-self:start}
@@ -73,10 +73,10 @@ body:has(.m3d){margin:0}
 
 /* ---------- Celular ---------- */
 @media(max-width:860px){
-  .m3d #m3d-historia{height:800svh}
+  .m3d #m3d-historia{height:940svh}
   .m3d #m3d-p1 h1{font-size:20.6vw}
   .m3d #m3d-p1 .pie{flex-direction:column;align-items:start;gap:14px}
-  .m3d #m3d-p2,.m3d #m3d-p3,.m3d #m3d-p4,.m3d #m3d-p5{padding:22px var(--lado) 34px;flex-direction:column;align-items:stretch;justify-content:space-between;gap:12px}
+  .m3d #m3d-p2,.m3d #m3d-p3,.m3d #m3d-p4,.m3d #m3d-p6,.m3d #m3d-p5{padding:22px var(--lado) 34px;flex-direction:column;align-items:stretch;justify-content:space-between;gap:12px}
   .m3d .paso h2,.m3d #m3d-p3 h2,.m3d #m3d-p5 h2{font-size:min(17.5vw,12svh)}
   .m3d #m3d-p5 .compra{gap:10px}
   .m3d #m3d-p5 .btn{align-self:stretch}
@@ -90,7 +90,7 @@ body:has(.m3d){margin:0}
 .m3d.static #m3d-historia{height:auto}
 .m3d.static #m3d-escena{position:static;height:auto;overflow:visible}
 .m3d.static #m3d-botin,.m3d.static #m3d-avance,.m3d.static .baja{display:none}
-.m3d.static .paso:is(#m3d-p1,#m3d-p2,#m3d-p3,#m3d-p4,#m3d-p5){position:static;display:flex;flex-direction:column;align-items:start;justify-content:start;gap:20px;padding:40px var(--lado)}
+.m3d.static .paso:is(#m3d-p1,#m3d-p2,#m3d-p3,#m3d-p4,#m3d-p5,#m3d-p6){position:static;display:flex;flex-direction:column;align-items:start;justify-content:start;gap:20px;padding:40px var(--lado)}
 .m3d.static .paso img{order:-1;height:auto;width:min(100%,900px);margin:0 auto}
 .m3d.static #m3d-p1 img{order:0}
 @media(prefers-reduced-motion:reduce){.m3d *{animation:none!important;transition:none!important}}
