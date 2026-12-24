@@ -2,7 +2,7 @@
    iniciarGiro3D(raiz) arranca sobre el markup de Home3DScreen y devuelve la función que lo apaga. */
 window.iniciarGiro3D = function (raiz) {
   const $ = id => raiz.querySelector('#m3d-' + id);
-  const BASE = 'hero3d/mambacurial-2/';
+  const BASE = 'hero3d/mambacurial-3/';
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
   const seg = (v, a, b) => clamp((v - a) / (b - a), 0, 1);
   const suave = t => t * t * (3 - 2 * t);
@@ -135,12 +135,12 @@ window.iniciarGiro3D = function (raiz) {
       alturas(); W = escena.clientWidth; H = escena.clientHeight;
       inicio = historia.offsetTop - parseFloat(getComputedStyle(escena).top); largo = historia.offsetHeight - H;
       const c = celu.matches, m = (a, b) => Math.min(a * W, b * H);
-      const A = c ? [.5, .5, m(1.04, 1.1)] : [.5, .67, m(.84, 1.06)];
+      const A = c ? [.5, .5, m(1.04, 1.1)] : [.5, .645, m(.84, 1.06)];
       const B = c ? [.5, .55, m(1.9, .86)] : [.72, .5, m(1.05, 1.62)];
       const C = c ? [.5, .52, m(1.04, 1)] : [.34, .5, m(.62, 1.3)];
       const D = c ? [.5, .48, m(1.06, 1)] : [.5, .38, m(.92, 1.5)];
       const F = c ? [.5, .52, m(1.04, 1)] : [.5, .42, m(.84, 1.4)];
-      const E = c ? [.5, .445, m(1.02, .56)] : [.32, .5, m(.6, 1.3)];
+      const E = c ? [.5, .415, m(1.02, .54)] : [.32, .5, m(.6, 1.3)];
       LUGAR = [[0, A], [c ? .11 : .04, A], [.18, B], [.25, B], [.39, C], [.46, C], [.61, D], [.71, D], [.81, F], [.88, F], [.96, E], [1, E]];
     }
     function entre(tabla, s, mezcla) {

@@ -24,7 +24,7 @@ function Home3DScreen({ navigate }) {
       <section id="m3d-historia" aria-label="El Mambacurial en 360 grados">
         <div id="m3d-escena">
           <div id="m3d-botin" aria-hidden="true">
-            <picture><source media="(max-width:860px)" srcSet="hero3d/mambacurial-2/m/000.webp" /><img id="m3d-poster" src="hero3d/mambacurial-2/d/000.webp" alt="" style={{ width: '100%', height: '100%' }} /></picture>
+            <picture><source media="(max-width:860px)" srcSet="hero3d/mambacurial-3/m/000.webp" /><img id="m3d-poster" src="hero3d/mambacurial-3/d/000.webp" alt="" style={{ width: '100%', height: '100%' }} /></picture>
             <canvas id="m3d-lienzo" />
           </div>
 
