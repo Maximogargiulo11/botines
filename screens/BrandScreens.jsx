@@ -1,4 +1,4 @@
-/* global React, BAG_DATA */
+/* global React, BAG_DATA, TalleStrip */
 
 function BrandsScreen({ navigate }) {
   return (
@@ -12,6 +12,8 @@ function BrandsScreen({ navigate }) {
         <h1 className="bag-brands-page__title">Marcas</h1>
         <p className="bag-brands-page__intro">Las cuatro marcas que definen el fútbol moderno. Cada una con su filosofía, su tecnología y su silueta firma. Selecciona una marca para explorar sus modelos en stock.</p>
       </header>
+
+      <TalleStrip navigate={navigate} />
 
       <section className="bag-brands-grid">
         {BAG_DATA.brands.map(b => (
