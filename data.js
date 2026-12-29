@@ -11,6 +11,101 @@ window.BAG_DATA = {
   },
   "articles": [
     {
+      "id": "cdufsbk",
+      "slug": "radar-semanal-bagc",
+      "brand": "",
+      "category": "NOVEDAD",
+      "title": "Radar Semanal BAGC",
+      "excerpt": "Los nuevos lanzamientos que marcarán el comienzo de 2027.",
+      "date": "28 de Diciembre de 2026",
+      "cover": "assets/1798560917349-B897F54E-E3BE-49FD-8D83-BB9B06E772B2.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [
+        {
+          "type": "text",
+          "id": "yc0zp8o",
+          "content": "Nike, Adidas, Puma y New Balance comienzan a preparar sus próximas colecciones, mientras aparecen novedades en modelos históricos y nuevas tendencias entre los futbolistas profesionales."
+        },
+        {
+          "type": "text",
+          "id": "39bcg8j",
+          "content": "El cierre de Diciembre llega con importantes novedades para el mundo de los botines. Las principales marcas deportivas comienzan a anticipar sus colecciones para 2027, con nuevos diseños, actualizaciones de modelos y el regreso de líneas históricas que prometen captar la atención de los futbolistas."
+        },
+        {
+          "type": "text",
+          "id": "fv0j730",
+          "content": "Uno de los lanzamientos más esperados es el nuevo pack de Nike, previsto para los primeros días de Enero. La colección ‘First Main’ incluiría nuevos colores en las líneas Mercurial, Phantom y Tiempo, con una combinación que tendría al naranja, blanco y negro como protagonistas. Además, la aparición de las nuevas Hypervenom asociadas a Erling Haaland vuelve a poner en escena una de las familias más reconocidas de la marca, con un prototipo de prueba en desarrollo con la posible nueva generación."
+        },
+        {
+          "type": "text",
+          "id": "njbvbnb",
+          "content": "Por su parte, Adidas también presenta novedades importantes además del regreso de AdiPure, una línea que recupera el protagonismo del cuero y busca ofrecer una experiencia orientada al confort y al contacto natural con la pelota. Su incorporación representa un movimiento interesante dentro del catálogo de la marca, junto a las tradicionales Predator y F50. También tendrá su nuevo pack para principios de Enero, que se caracteriza por presentar colores fluorescentes y llamativos."
+        },
+        {
+          "type": "text",
+          "id": "vvre0tw",
+          "content": "El comienzo de 2027 también tendrá actividad para Puma y New Balance, que preparan nuevas propuestas para sus principales familias de botines. Entre los modelos que aparecen en el calendario de lanzamientos se encuentran actualizaciones de colores para Future, King, Ultra, Furon, Tekela y 442."
+        },
+        {
+          "type": "text",
+          "id": "55xc73e",
+          "content": "Mientras tanto, el fútbol profesional continúa siendo una referencia para identificar tendencias. Los botines utilizados por figuras como Erling Haaland, Declan Rice, Cole Palmer y Bruno Fernandes generan interés y permiten observar qué modelos y tecnologías eligen los jugadores de primer nivel."
+        },
+        {
+          "type": "text",
+          "id": "yfscyr2",
+          "content": "En definitiva, para el comienzo del nuevo año, Enero se presenta como un mes importante para el mercado del calzado de fútbol. Las nuevas colecciones, la recuperación de modelos históricos y las elecciones de los futbolistas profesionales serán algunos de los principales temas a seguir."
+        },
+        {
+          "type": "text",
+          "id": "om52ps4",
+          "content": "Desde Botines Alta Gama Córdoba continuaremos siguiendo cada lanzamiento, filtración y novedad para acercarles información actualizada y ayudar a los jugadores a conocer las últimas tendencias del mundo de los botines."
+        }
+      ],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
+      "id": "hp4uhge",
+      "slug": "partido-de-despedida-de-carlos-tevez",
+      "brand": "",
+      "category": "EDITORIAL",
+      "title": "Partido de despedida de Carlos Tévez ",
+      "excerpt": "",
+      "date": "21 de Diciembre de 2026",
+      "cover": "assets/1798560878968-IMG_5175.jpeg",
+      "coverWidth": "",
+      "coverHeight": "",
+      "imagenCard": "",
+      "imagenCardWidth": "",
+      "imagenCardHeight": "",
+      "imagenCarrusel": "",
+      "imagenCarruselWidth": "",
+      "imagenCarruselHeight": "",
+      "coverVideo": "",
+      "featured": true,
+      "sizesUS": [],
+      "sizesUK": [],
+      "contentBlocks": [],
+      "relatedProduct": null,
+      "showFeaturedOnHome": false,
+      "showInHome": true,
+      "featuredWide": false
+    },
+    {
       "id": "dpxg5pn",
       "slug": "radar-semanal-bagc",
       "brand": "",
@@ -28,7 +123,7 @@ window.BAG_DATA = {
       "imagenCarruselWidth": "",
       "imagenCarruselHeight": "",
       "coverVideo": "",
-      "featured": true,
+      "featured": false,
       "sizesUS": [],
       "sizesUK": [],
       "contentBlocks": [
