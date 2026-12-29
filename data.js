@@ -80,10 +80,10 @@ window.BAG_DATA = {
     },
     {
       "id": "hp4uhge",
-      "slug": "partido-de-despedida-de-carlos-tevez",
+      "slug": "los-botines-tambien-fueron-protagonistas-en-la-despedida-de-carlos-tevez",
       "brand": "",
       "category": "EDITORIAL",
-      "title": "Partido de despedida de Carlos Tévez ",
+      "title": "Los botines también fueron protagonistas en la despedida de Carlos Tévez.",
       "excerpt": "",
       "date": "21 de Diciembre de 2026",
       "cover": "assets/1798560878968-IMG_5175.jpeg",
@@ -99,7 +99,148 @@ window.BAG_DATA = {
       "featured": true,
       "sizesUS": [],
       "sizesUK": [],
-      "contentBlocks": [],
+      "contentBlocks": [
+        {
+          "type": "text",
+          "id": "6n6b9je",
+          "content": "Una noche cargada de historia, grandes figuras del fútbol y modelos que representan distintas épocas del deporte. La despedida de Carlos Tévez en La Bombonera también dejó una interesante selección de botines para analizar."
+        },
+        {
+          "type": "text",
+          "id": "j6apw3l",
+          "content": "La despedida de Carlos Tévez reunió a grandes figuras del fútbol argentino e internacional en una jornada especial. Sin embargo, más allá de los nombres propios y de los recuerdos que dejó el encuentro, hubo otro protagonista que merece nuestra atención: los botines."
+        },
+        {
+          "type": "text",
+          "id": "3e8to7u",
+          "content": "Para los amantes del equipamiento deportivo, este tipo de acontecimientos representan una oportunidad para observar modelos, generaciones y elecciones que muchas veces pasan desapercibidas."
+        },
+        {
+          "type": "text",
+          "id": "00bh8wj",
+          "content": "Tévez y dos modelos que marcaron su carrera."
+        },
+        {
+          "type": "text",
+          "id": "zdxfpq1",
+          "content": "Uno de los aspectos más interesantes de la noche estuvo en la elección de los botines del propio Tévez. El delantero decidió recuperar dos modelos vinculados a momentos muy importantes de su trayectoria futbolística."
+        },
+        {
+          "type": "text",
+          "id": "w4p153v",
+          "content": "Nike Air Zoom Total 90 II (2002)"
+        },
+        {
+          "type": "text",
+          "id": "s07ol5r",
+          "content": "El segundo modelo elegido fue el Magista Obra II, por los dos goles convertidos a River Plate en el Monumental también (aunque en esa ocasión los convirtió con unos Nike Magista Obra I, quizás haya tomado por equivocación sin querer), una silueta que representa una generación muy diferente dentro de la evolución del calzado deportivo."
+        },
+        {
+          "type": "text",
+          "id": "8u94bau",
+          "content": "Su construcción Flyknit, el cuello Dynamic Fit y su particular diseño marcaron una etapa importante en la búsqueda de mayor adaptación y comodidad alrededor del pie."
+        },
+        {
+          "type": "text",
+          "id": "pgap8d8",
+          "content": "La elección de ambos modelos no parece casual: son dos botines asociados a momentos importantes de su carrera y que representan distintas etapas de la evolución tecnológica de Nike."
+        },
+        {
+          "type": "text",
+          "id": "h0rph2h",
+          "content": "Las grandes figuras y sus elecciones de botines. Destacamos la presencia de Lionel Messi, quien se presentó con sus Adidas F50 ‘El Último Tango’."
+        },
+        {
+          "type": "text",
+          "id": "jix651j",
+          "content": "La convocatoria también permitió reunir a futbolistas de distintas generaciones y procedencias: "
+        },
+        {
+          "type": "text",
+          "id": "v7dwlu0",
+          "content": "Lionel Messi, Sergio Agüero, Martín Palermo, Gabriel Batistuta, Leandro Paredes, Arturo Vidal, Ryan Giggs, Patrice Evra, Rio Ferdinand y Gianluigi Buffon fueron algunos de los nombres que formaron parte de la celebración."
+        },
+        {
+          "type": "text",
+          "id": "0pl1scq",
+          "content": "Destacamos la presencia de Lionel Messi, quien se presentó con sus Adidas F50 ‘El Último Tango’."
+        },
+        {
+          "type": "text",
+          "id": "hkre1vb",
+          "content": "Quien nos llamó la atención fue cuando presentaron a Kun Aguero, saltó al campo de juego con unos Adidas Copa Pure 3 ‘Road To Glory’. Un jugador que tuvo contrato con Puma toda su carrera futbolística, y hasta el día de hoy."
+        },
+        {
+          "type": "text",
+          "id": "ipaj1e1",
+          "content": "Martín Palermo, el goleador histórico de Boca Juniors, fue otra cara que representó en su momento a Puma y jugó con unos King."
+        },
+        {
+          "type": "text",
+          "id": "e24g1jf",
+          "content": "La gloria italiana y compañero del Apache en Juventus, Gianluca Buffon, utilizó unos Adidas Predator en su versión lengüeta."
+        },
+        {
+          "type": "text",
+          "id": "37yal92",
+          "content": "No sólo fueron invitados jugadores de fútbol, sino también figuras icónicas de otros deportes como los tenistas argentinos, grandes amigos de Carlos, como Diego Swzarman y Juan Martín del Potro, que terminó jugando con los botines que le prestó el arquero Gian. ¡Por suerte calzaban igual! Y Franco Colapinto, quien prácticamente no habíamos visto nunca con botines puestos hasta que ingresó en el segundo tiempo con los Adidas AdiPure."
+        },
+        {
+          "type": "text",
+          "id": "tycnkpe",
+          "content": "Y como lo clásico nunca muere, logramos ver el típico Adidas Copa Mundial de toda la vida en los pies de Giorgio Chellini y Chicho Serna."
+        },
+        {
+          "type": "text",
+          "id": "90mhj6t",
+          "content": "Creemos igual que, el otro otro invitado especial y figura actual del plantel de Boca Juniors tras obtener los 3 títulos, Leandro Paredes, le realizó el mejor homenaje calzándose los Nike Phantom Venom ‘Future DNA’: una re-edición moderna de Total 90. ¿Un dato de color? Se los entregó Stefano de @autaygloria como obsequio y en un medio talle al que calza el mediocampista argentino."
+        },
+        {
+          "type": "text",
+          "id": "c1ptuu7",
+          "content": "Desde la perspectiva del equipamiento, la presencia de tantos futbolistas históricos abre una interesante posibilidad de análisis."
+        },
+        {
+          "type": "text",
+          "id": "fr3ule0",
+          "content": "Cada jugador construyó su carrera con determinadas preferencias de calzado, marcas y modelos. Algunos estuvieron vinculados durante años a determinadas líneas, mientras que otros fueron protagonistas de distintas generaciones de botines."
+        },
+        {
+          "type": "text",
+          "id": "g6nbck9",
+          "content": "En este sentido, resulta especialmente interesante observar las diferencias entre los modelos clásicos y las propuestas actuales, tanto en materiales como en construcción, diseño y tecnologías de ajuste."
+        },
+        {
+          "type": "text",
+          "id": "tsjceco",
+          "content": "Un encuentro entre distintas generaciones de botines."
+        },
+        {
+          "type": "text",
+          "id": "92c54qu",
+          "content": "Una de las particularidades de este tipo de encuentros es que permiten reunir en una misma cancha modelos que representan diferentes momentos de la historia del fútbol."
+        },
+        {
+          "type": "text",
+          "id": "7rqh27f",
+          "content": "Desde los diseños tradicionales de cuero hasta las construcciones sintéticas y tejidos modernos, los botines fueron evolucionando para responder a nuevas necesidades de los futbolistas."
+        },
+        {
+          "type": "text",
+          "id": "i7qvvun",
+          "content": "Pero hay algo que permanece: la elección de un modelo también puede estar relacionada con la comodidad, la confianza y las preferencias personales de cada jugador."
+        },
+        {
+          "type": "text",
+          "id": "haa74yg",
+          "content": "La despedida de Tévez fue una buena oportunidad para recordar que los botines no son simplemente una herramienta de trabajo. En muchos casos, terminan formando parte de la identidad y de los recuerdos de quienes los utilizaron."
+        },
+        {
+          "type": "text",
+          "id": "4wxwut5",
+          "content": "En Botines Alta Gama Córdoba creemos que detrás de cada botín hay una historia que merece ser contada."
+        }
+      ],
       "relatedProduct": null,
       "showFeaturedOnHome": false,
       "showInHome": true,
