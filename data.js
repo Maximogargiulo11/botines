@@ -239,6 +239,75 @@ window.BAG_DATA = {
           "type": "text",
           "id": "4wxwut5",
           "content": "En Botines Alta Gama Córdoba creemos que detrás de cada botín hay una historia que merece ser contada."
+        },
+        {
+          "type": "image",
+          "id": "jgg3yws",
+          "src": "assets/1798561908419-IMG_5181.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "image",
+          "id": "x8gizi4",
+          "src": "assets/1798561923373-IMG_5178.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "image",
+          "id": "uq1v78i",
+          "src": "assets/1798561935356-IMG_5172.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "image-pair",
+          "id": "qg0zid4",
+          "left": {
+            "src": "assets/1798561947279-IMG_5173.jpeg"
+          },
+          "right": {
+            "src": "assets/1798561959640-IMG_5174.jpeg"
+          }
+        },
+        {
+          "type": "image",
+          "id": "0v61qqx",
+          "src": "assets/1798562004968-IMG_5156.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "image",
+          "id": "u5y51um",
+          "src": "assets/1798562049134-IMG_5158.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "image",
+          "id": "mwgid7h",
+          "src": "assets/1798562060050-IMG_5169.jpeg",
+          "width": "",
+          "height": ""
+        },
+        {
+          "type": "image-pair",
+          "id": "kcs7z3g",
+          "left": {
+            "src": "assets/1798562072113-IMG_5166.jpeg"
+          },
+          "right": {
+            "src": "assets/1798562080814-IMG_5165.jpeg"
+          }
+        },
+        {
+          "type": "image",
+          "id": "0scxfme",
+          "src": "assets/1798562089439-IMG_5164.jpeg",
+          "width": "",
+          "height": ""
         }
       ],
       "relatedProduct": null,
