@@ -1,6 +1,6 @@
 /* global React, ReactDOM, BAG_DATA */
 /* global Navbar, Footer, CartDrawer, SubscribePopup */
-/* global Home3DScreen, HomeScreen, ArticleScreen, BrandsScreen, BrandScreen, ModelScreen, ProductScreen, PoliticaScreen, FaqScreen, CheckoutScreen */
+/* global Home3DScreen, HomeScreen, ArticleScreen, SearchScreen, BrandsScreen, BrandScreen, ModelScreen, ProductScreen, PoliticaScreen, FaqScreen, CheckoutScreen */
 /* global useTweaks, TweaksPanel, TweakSection, TweakRadio, TweakColor */
 
 const { useState, useEffect, useMemo } = React;
@@ -124,6 +124,7 @@ function App() {
   else if (parts[0] === 'inicio') screen = <HomeScreen variant="inicio" navigate={navigate} />;
   else if (parts[0] === 'lanzamientos' && !parts[1]) screen = <HomeScreen variant="lanzamientos" navigate={navigate} />;
   else if (parts[0] === 'lanzamientos') screen = <ArticleScreen slug={parts[1]} navigate={navigate} />;
+  else if (parts[0] === 'buscar') screen = <SearchScreen navigate={navigate} />;
   else if (parts[0] === 'marcas' && !parts[1]) screen = <BrandsScreen navigate={navigate} />;
   else if (parts[0] === 'marcas' && parts[1] && !parts[2]) screen = <BrandScreen brandSlug={parts[1]} navigate={navigate} />;
   else if (parts[0] === 'marcas' && parts[2] && !parts[3]) screen = <ModelScreen brandSlug={parts[1]} modelSlug={parts[2]} navigate={navigate} />;

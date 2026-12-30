@@ -81,6 +81,7 @@ function Navbar({ route, navigate, cartCount, onCartClick }) {
             </a>
             {dropdownOpen && (
               <div className="bag-nav__dropdown" onMouseEnter={openDropdown} onMouseLeave={closeDropdownDeferred}>
+                <a href="/buscar" className="bag-nav__dropdown-item" onClick={(e) => { e.preventDefault(); setDropdownOpen(false); navigate('/buscar'); }}>Buscar por talle</a>
                 {brands.map(b => (
                   <a
                     key={b.slug}
@@ -94,7 +95,11 @@ function Navbar({ route, navigate, cartCount, onCartClick }) {
           </div>
         </nav>
 
-        {/* Right: cart */}
+        {/* Right: buscador + cart */}
+        <div className="bag-nav__right">
+        <a className="bag-nav__search" href="/buscar" aria-label="Buscar botines" onClick={(e) => { e.preventDefault(); setMobileOpen(false); navigate('/buscar'); }}>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 L21 21"/></svg>
+        </a>
         <button className="bag-nav__cart" onClick={onCartClick} aria-label={`Carrito (${cartCount})`}>
           <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
             <path d="M5 7h14l-1.5 11.5a2 2 0 0 1-2 1.75h-7a2 2 0 0 1-2-1.75L5 7z"/>
@@ -102,6 +107,7 @@ function Navbar({ route, navigate, cartCount, onCartClick }) {
           </svg>
           {cartCount > 0 && <span className="bag-nav__cart-badge">{cartCount}</span>}
         </button>
+        </div>
       </div>
 
       {/* Mobile menu */}
@@ -112,6 +118,7 @@ function Navbar({ route, navigate, cartCount, onCartClick }) {
           <a href="#" onClick={(e) => { e.preventDefault(); setMobileOpen(false); navigate('/lanzamientos'); }}>LANZAMIENTOS</a>
           <div className="bag-nav__mobile-group">
             <div className="bag-nav__mobile-group-label">BOTINES</div>
+            <a href="/buscar" className="bag-nav__mobile-sub" onClick={(e) => { e.preventDefault(); setMobileOpen(false); navigate('/buscar'); }}>Buscar por talle</a>
             {brands.map(b => (
               <a key={b.slug} href="#" className="bag-nav__mobile-sub" onClick={(e) => { e.preventDefault(); setMobileOpen(false); navigate(`/marcas/${b.slug}`); }}>{b.name}</a>
             ))}
